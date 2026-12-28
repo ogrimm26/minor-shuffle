@@ -1,0 +1,15 @@
+{
+  "name": "minor-shuffle",
+  "private": true,
+  "scripts": {
+    "engrave": "node build/engrave.js galop && node build/engrave.js polka && node build/engrave.js galop+ && node build/engrave.js polka+",
+    "build": "npm run engrave && python3 build/build.py",
+    "test": "node test/joins.js && node test/hands.js && node test/quartet.js && node test/cohesion.js"
+  },
+  "dependencies": {
+    "@napi-rs/canvas": "^1.2.1",
+    "@resvg/resvg-js": "^2.6.2",
+    "jsdom": "^31.3.0",
+    "vexflow": "^4.2.5"
+  }
+}

@@ -1,0 +1,3 @@
+// writes a spread of dances as MusicXML and MIDI into /tmp/ex4, to be read back elsewhere
+global.Music=require('../src/music.js');global.Player=require('../src/player.js');global.Quartet=require('../src/quartet.js');const E=require('../src/export.js'),fs=require('fs');fs.mkdirSync('/tmp/ex4',{recursive:true});
+for(const [d,n,t,by] of [['polka',21846,0],['polka',43691,3],['polka+',21846,0],['polka+',65536,6],['galop+',40217,-6],['galop+',12345,1],['polka',21846,0,'quartet'],['polka',1,-6,'quartet'],['polka+',50001,6,'quartet'],['galop',21846,-6,'quartet'],['galop',65536,6,'quartet'],['galop+',40217,0,'quartet']]){const h=Music.fromNumber(n),f='/tmp/ex4/'+d+n+'_'+t+(by?'_q':'');fs.writeFileSync(f+'.xml',E.xml(d,h,t,by));fs.writeFileSync(f+'.mid',E.midi(d,h,t,by))}
