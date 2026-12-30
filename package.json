@@ -1,10 +1,10 @@
 {
-  "name": "minor-shuffle",
+  "name": "deal-me-a-dance",
   "private": true,
   "scripts": {
-    "engrave": "node build/engrave.js galop && node build/engrave.js polka && node build/engrave.js galop+ && node build/engrave.js polka+",
-    "build": "npm run engrave && python3 build/build.py",
-    "test": "node test/joins.js && node test/hands.js && node test/quartet.js && node test/cohesion.js"
+    "engrave": "node build/engrave.js galop && node build/engrave.js polka",
+    "build": "node build/themes.js && npm run engrave && python3 build/build.py",
+    "test": "node test/joins.js && node test/hands.js && node test/cohesion.js && node test/density.js && node test/journey.js"
   },
   "dependencies": {
     "@napi-rs/canvas": "^1.2.1",

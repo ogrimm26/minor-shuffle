@@ -5,9 +5,9 @@ SR=48000
 def bank(f): 
     b=subprocess.run(['ffmpeg','-v','error','-i',f,'-ac','1','-ar',str(SR),'-f','f32le','-'],capture_output=True).stdout;return np.frombuffer(b,np.float32)
 def one(a):
-    name,L=a;B={k:bank('snd/%s.webm'%{'quartet':'strings'}.get(k,k)) for k in ('piano','quartet')};end=max(e['stop'] for e in L)+.2;N=int(end*SR);out={}
+    name,L=a;b=bank('snd/piano.webm');end=max(e['stop'] for e in L)+.2;N=int(end*SR);out={}
     for e in L:
-        b=B[e['bank']];i0=int(e['t']*SR);n=int((e['stop']-e['t'])*SR)
+        i0=int(e['t']*SR);n=int((e['stop']-e['t'])*SR)
         if n<=0: continue
         pos=e['o']*SR+np.arange(n)*e['r'];k=pos.astype(int);k=np.minimum(k,len(b)-2);fr=pos-pos.astype(int);y=b[k]*(1-fr)+b[k+1]*fr;t=np.arange(n)/SR+e['t'];g=np.zeros(n);v=0.
         ev=e['G']['gE']
@@ -18,8 +18,6 @@ def one(a):
                 a0=ev[j-1][2];u=np.clip((t[m]-a0)/(q[2]-a0),0,1);g[m]=v+(q[1]-v)*u;v=q[1]
             else: g[m]=q[1]+(g[m]-q[1])*np.exp(-(t[m]-q[2])/q[3])
         y=y*g
-        if 'f' in e: # second-order lowpass
-            F=np.fft.rfft(y,2*n);f=np.fft.rfftfreq(2*n,1/SR);w=f/e['f'];y=np.fft.irfft(F/(1-w**2+1j*w/.75),2*n)[:n]
         o=out.setdefault(e['part'],np.zeros(N));z=min(N,i0+n);o[i0:z]+=y[:z-i0]
     return name,out
 def lufs(x):

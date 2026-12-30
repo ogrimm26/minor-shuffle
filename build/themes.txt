@@ -1,0 +1,197 @@
+# The four galops. The four polkas are in src/music.js, written out whole.
+#
+# A theme is one tune of sixteen bars, and it goes somewhere. The King's opening comes back when the tune does (the jack, the eight) and is changed when it does; between times another idea answers it, lower or higher.
+# The harmony leaves home: it borrows the dominant of the chord to come, or closes the first half in another key, and the tonic is kept back until it counts. test/journey.js counts this.
+#
+# The four suits of a card head for the same notes in their own manner, in both bars:
+#   spades break the chord; hearts lean, and have a shake or a trill; diamonds curl round a note; clubs crush a note, shake a quick triplet, repeat a note or stamp, and hop
+# An ornament sits at the head of a bar and leads on. It never holds up the end of one.
+# The Queen, the ace and the nine mostly end on a rest, so the phrases breathe. The ten and the nine are one line of four bars, landing on the dominant.
+#
+# One thing to a beat: a busy beat has a plain one beside it. A chromatic note leads into the next note and is never one of a run. test/density.js counts this against the polkas.
+#
+# "@galop S | D | words": the dance, the King's suit, the left hand, what it is. Left hand: D bass and chord, H one bass and three soft chords
+# "K a | b": the harmony of two bars. "K@ x", "K& x": figures to use on that card. "KS x ; y": the card. "7= y": a second bar shared by all four suits. HI and LO are the last chord, high or low
+
+@galop S | D | a rocket up the chord, a tumble back down; the rocket comes back darker on the jack, and doubled on the eight
+K d3,f3 a3,a2,0,i | a2,g3 c#4,a2,0,V7
+Q c#3,g3 a3,a2,0,V65 | d3,f3 a3,d3,0,i
+J d3,f#3 c4,a2,0,V7/iv | g2,g3 bb3,d3,0,iv
+A bb2,g#3 d4,bb2,0,Ger6 | a2,a3 c#4,a2,rest,V
+10 f2,a3 c4,c3,0,III | c3,e3 bb3,g2,0,V7/III
+9 g#2,f3 b3,d3,0,viio7/V | a2,g3 c#4,a2,lead c#3,V7
+8 d3,f3 a3,a2,0,i | g2,g3 bb3,d3,0,iv
+7 a2,a3 d4,a2,g3 c#4,i64 V7 | d3,f3 a3,d2 d3,rest,i
+KS (d5:s f5:s a5:s d6:2). f6:2. d6:2. ; bb5:2. (a5 g5) e5:2. c#5:2.
+QS (c#5 e5 g5 e5) a5:2. g5:2. ; (f5 d5 a4 d5) f5:2. r:2
+QH (d5:2 c#5:2 e5:2 g5:2) ; (g5:2 f5:2 d5:2). r:2
+QD (c#5 d5 e5 f5) g5:2. e5:2. ; (f5 g5 f5 e5) d5:2. r:2
+QC c#5:2. (e5 g5) {g#5}a5:2. g5:2. ; (f5:s g5:s f5:s) d5:2. a4:2.> r:2
+J@ (f#5:s a5:s c6:s eb6:2).
+JS @ c6:2. a5:2. ; (bb5 g5 d5 g5) bb5:2. d6:2.
+JH @ (d6:2 c6:2) ; (bb5:3^c6 a5 g5:2 bb5:2)
+JD @ (d6 eb6 d6 c6) ; (bb5 c6 bb5 a5) g5:2. bb5:2.
+JC @ {b5}c6:2. a5:2. ; bb5:2. (d6 bb5) g5:2. bb5:2.
+AS (f6 d6 bb5 d6) bb5:2. g#5:2. ; (a5 e5 c#5 e5) a5:2.> r:2
+AH (f6:3 e6 d6:2 bb5:2) ; (a5:2 e5:2 a5:2). r:2
+AD (f6 e6 d6 c6) bb5:2. g#5:2. ; (a5 b5 a5 g#5) a5:2.> r:2
+AC f6:2. (e6 d6) bb5:2. g#5:2. ; a5:2. a5:2. a5:2.> r:2
+10S (c5 f5 a5 f5) c6:2. a5:2. ; (bb5 g5 e5 g5) c5:2. e5:2.
+10H (a5:3^bb5 g5 f5:2 c5:2) ; (bb5:3 a5 g5:2 e5:2)
+10D c5:2. f5:2. (g5 a5 bb5 a5) ; (bb5 a5 g5 f5) e5:2. c5:2.
+10C c5:2. (f5 a5) {b5}c6:2. a5:2. ; bb5:2. (a5 g5) e5:2. c5:2.
+9S (d5 g#5 b5 g#5) d6:2. b5:2. ; (c#6 a5 e5 g5) a5:2. r:2
+9H (c6:3 b5 g#5:2 b5:2) ; (bb5:3 g5 a5:2). r:2
+9D d5:2. g#5:2. (b5 c#6 d6 b5) ; (c#6 d6 c#6 b5) a5:2. r:2
+9C d5:2. (g#5 b5) {c#6}d6:2. b5:2. ; (a5:s b5:s a5:s) e5:2. a5:2.> r:2
+8@ (d5:s f5:s a5:s d6:2).
+8S @ (f5:s a5:s d6:s f6:2). ; (g6 d6 bb5 d6) bb5:2. g5:2.
+8H @ f6:4 ; (g6:3 d6 c6:2 bb5:2)
+8D @ (d6 e6 f6 d6) ; (g6 f6 eb6 d6) bb5:2. g5:2.
+8C @ {e6}f6:2. r:2 ; {f#6}g6:2. (d6 c6) bb5:2. g5:2.
+7S (a5 f5 d5 f5) e5:2. c#5:2.
+7H (a5:3^bb5 f5 e5:2 c#5:2)
+7D (a5 bb5 a5 f5) e5:2. c#5:2.
+7C {g#5}a5:2. f5:2. (e5:s f5:s e5:s) c#5:2.
+7= (d5:s f5:s a5:s d6:2). HI
+
+@galop H | H | a note leaning in from under, long and short, and a fall. Its ornaments sit at the head of a bar and lead on
+K d3,f3 a3,a2,0,i | g2,g3 bb3,d3,0,iv
+Q e3,g3 c#4,a2,0,V43 | a2,g3 c#4,a2,lead c#3,V7
+J d3,f3 a3,a2,0,i | bb2,f3 d4,f2,0,VI
+A g2,e3 bb3,a2,g3 c#4,iio65 V7 | d3,f3 a3,d3,rest,i
+10 g2,g3 bb3,d3,0,iv | f2,a3 c4,c3,0,III
+9 e3,bb3 d4,g2,0,iio7 | a2,g3 c#4,a2,lead c#3,V7
+8 d3,f3 a3,a2,0,i | g2,g3 bb3,d3,0,iv
+7 a2,a3 d4,a2,g3 c#4,i64 V7 | d3,f3 a3,d2 d3,rest,i
+KH (g#5:3 a5 d6:4) ; (bb5:3^c6 a5 g5:2 d5:2)
+Q@ (d#5:3 e5
+QS @ a5:2 c#6:2) ; (g5 e5 c#5 e5 a5:2). r:2
+QH @ a5:3 bb5) ; (g5:3^a5 f5 e5:2). r:2
+QD @ a5 b5 c#6 a5) ; (g5 a5 g5 f5 e5:2). r:2
+QC @ a5:2). g5:2. ; (e5:s f5:s e5:s) c#5:2. e5:2.> r:2
+J@ (g#5:3 a5
+JS @ d6:2 f6:2) ; (d6 bb5 f5 bb5 d6:2). bb5:2.
+JH @ f6:4) ; (d6:3^eb6 c6 bb5:2 f5:2)
+JD @ d6 e6 f6 e6) ; (d6 eb6 d6 c6 bb5:2). f5:2.
+JC @ d6:2). f6:2. ; (d6:s eb6:s d6:s) bb5:2. f5:2. bb5:2.
+AS (bb5 g5 e5 g5 e5:2 c#5:2) ; (d5 f5 a5 f5 d5:2). r:2
+AH (bb5:3^c6 g5 e5:2 c#5:2) ; (e5:2 d5:4) r:2
+AD (bb5 a5 g5 f5 e5:2 c#5:2) ; (d5 e5 f5 e5 d5:2). r:2
+AC (bb5:3 g5) {d#5}e5:2. c#5:2. ; (d5:s e5:s d5:s) a5:2. d5:2.> r:2
+10@ (c#6:3 d6
+10& (b5:3 c6
+10S @ bb5:2 g5:2) ; & a5:2 f5:2)
+10H @ g5:4) ; & f5:4)
+10D @ c6 bb5 a5 g5) ; & bb5 a5 g5 f5)
+10C @ bb5:2). d6:2. ; & a5:2). c6:2.
+9@ (a5:3 bb5
+9S @ g5:2 e5:2) ; (c#5 e5 a5 c#6 a5:2). r:2
+9H @ e5:4) ; (g5:3^a5 e5 a5:2). r:2
+9D @ a5 g5 f5 e5) ; (g5 a5 g5 f5 e5:2). r:2
+9C @ g5:2). e5:2. ; (g5:s a5:s g5:s) e5:2. a5:2.> r:2
+8@ (c#6:3 d6
+8S @ a5:2 f6:2) ; (g6 d6 bb5 d6 g6:2). d6:2.
+8H @ f6:4) ; (g6:3 f6 eb6:2 d6:2)
+8D @ e6 f6 e6 d6) ; (g6 f6 eb6 d6 bb5:2). d6:2.
+8C @ f6:2). d6:2. ; {f#6}g6:2. d6:2. (bb5:s c6:s bb5:s) d6:2.
+7S (a5 f5 d5 f5 e5:2 c#5:2)
+7H (a5:3^bb5 f5 e5:2 c#5:2)
+7D (a5 bb5 a5 f5 e5:2 c#5:2)
+7C {g#5}a5:2. f5:2. (e5:s f5:s e5:s) c#5:2.
+7= (e5:2 d5:2) LO
+
+@galop D | D | a friska: a note, the one under it, back, and a leap; the leap goes sour on the jack, widens a half step a bar over one low note through the ten and nine, and is doubled on the eight
+K d3,f3 a3,a2,0,i | a2,g3 c#4,a2,0,V7
+Q c#3,g3 a3,a2,0,V65 | d3,f3 a3,d3,0,i
+J f2,a3 eb4,c3,0,V7/VI | bb2,f3 d4,f2,0,VI
+A e3,g3 bb3,c3,0,V7/III | f2,a3 c4,f2,rest,III
+10 d3,f#3 c4,a2,0,V7/iv | g2,g3 bb3,d3,0,iv
+9 g#2,f3 b3,d3,0,viio7/V | a2,g3 c#4,a2,lead c#3,V7
+8 d3,f3 a3,a2,0,i | g2,g3 bb3,d3,0,iv
+7 a2,a3 d4,a2,g3 c#4,i64 V7 | d3,f3 a3,d2 d3,rest,i
+KD (a5 g#5 a5 d6) f6:2. d6:2. ; (bb5 a5 bb5 g5) e5:2. c#5:2.
+QS (c#5 e5 g5 e5) bb5:2. g5:2. ; (f5 a5 d6 a5) d5:2. r:2
+QH (e5:2 f5:2 g5:2 bb5:2) ; (bb5:2 a5:2 d5:2). r:2
+QD (e5 f5 g5 a5) bb5:2. g5:2. ; (f5 e5 f5 a5) d5:2. r:2
+QC e5:2. (f5 g5) {a5}bb5:2. g5:2. ; (f5:s g5:s f5:s) a5:2. d5:2.> r:2
+J@ (a5 g#5 a5 eb6)
+J& (bb5 a5 bb5 f6)
+JS @ c6:2. a5:2. ; & d6:2. bb5:2.
+JH @ (d6:2 c6:2) ; (f6:3 eb6 d6:2 bb5:2)
+JD @ (d6 c6 a5:2) ; & (d6 c6 bb5:2)
+JC @ {b5}c6:2. r:2 ; & d6:2. f5:2.
+A@ (g5 f#5 g5 bb5)
+AS @ g5:2. e5:2. ; (f5 a5 c6 a5) f5:2. r:2
+AH @ (d6:2 c6:2) ; (bb5:2 a5:2 f5:2). r:2
+AD @ (a5 bb5 g5:2) ; (f5 g5 a5:2) f5:2. r:2
+AC @ {b5}c6:2. g5:2. ; f5:2. f5:2. f5:2.> r:2
+10@ (d5 c#5 d5 f#5)
+10& (d5 c#5 d5 g5)
+10S @ a5:2. c6:2. ; & bb5:2. d6:2.
+10H @ (bb5:2 a5:2) ; & (a5:2 g5:2)
+10D @ (a5 bb5 a5:2) ; & (bb5 c6 bb5:2)
+10C @ {g#5}a5:2. r:2 ; & {a5}bb5:2. r:2
+9@ (d5 c#5 d5 g#5)
+9S @ b5:2. d6:2. ; (c#6 a5 e5 g5) a5:2. r:2
+9H @ (c6:2 b5:2) ; (c#6:3^d6 b5 a5:2). r:2
+9D @ (b5 c#6 b5:2) ; (a5 b5 c#6:2) a5:2. r:2
+9C @ {a#5}b5:2. r:2 ; (a5:s b5:s a5:s) e5:2. a5:2.> r:2
+8@ (f5 e5 f5 a5)
+8S @ (d6 c#6 d6 f6) ; (g6 d6 bb5 d6) bb5:2. g5:2.
+8H @ f6:4 ; (g6:3 d6 c6:2 bb5:2)
+8D @ (d6 e6 f6:2) ; (g6 f#6 g6 d6) bb5:2. g5:2.
+8C @ {c#6}d6:2. f6:2. ; {f#6}g6:2. d6:2. (bb5:s c6:s bb5:s) g5:2.
+7@ (a5 g#5 a5 f5)
+7S @ e5:2. c#5:2.
+7H @ (g5:2 e5:2)
+7D @ (e5 f5 e5:2)
+7C @ (e5:s f5:s e5:s) c#5:2.
+7= (d5 c#5 d5 f5) HI
+
+@galop C | D | thirds in the csardas rhythm, short, long, short; the jack takes it up to the flat second, the ten finds it low and in the sun, the nine turns it dark again
+K d3,f3 a3,a2,0,i | a2,g3 c#4,e3,0,V7
+Q e3,g3 c#4,a2,0,V43 | d3,f3 a3,d3,0,i
+J d3,f3 a3,a2,0,i | g2,bb3 eb4,g2,0,bII6
+A a2,a3 d4,a2,g3 c#4,i64 V7 | d3,f3 a3,d3,rest,i
+10 f2,a3 c4,c3,0,III | c3,e3 bb3,g2,0,V7/III
+9 bb2,g#3 d4,bb2,0,Ger6 | a2,g3 c#4,a2,lead c#3,V7
+8 d3,f3 a3,a2,0,i | g2,g3 bb3,g2,0,iv
+7 a2,a3 d4,a2,g3 c#4,i64 V7 | d3,f3 a3,d2 d3,rest,i
+KC [f5_a5]. [a5_d6]:2.> [f5_a5]. [f5_a5]:2. [d5_f5]:2. ; ([g5_bb5] [f5_a5] [e5_g5] [f5_a5]) [e5_g5]:2. [c#5_e5]:2.
+QS (e5 c#5 a4 c#5) e5:2. g5:2. ; (f5 d5 a4 d5) [d5_f5]:2. r:2
+QH (bb5:3^c6 a5 g5:2 e5:2) ; ([e5_g5]:2 [d5_f5]:2) [d5_f5]:2. r:2
+QD (e5 f5 g5 f5) e5:2. c#5:2. ; ([f5_a5] [e5_g5] [d5_f5] [e5_g5]) [d5_f5]:2. r:2
+QC {d#5}e5:2. (g5 bb5) a5:2. g5:2. ; [d5_f5]. [f5_a5]:2.> [d5_f5]. [d5_f5]:2.> r:2
+J@ [f5_a5]. [a5_d6]:2.> [f5_a5].
+J& [g5_bb5]. [bb5_eb6]:2.> [g5_bb5].
+JS @ a5:2. d6:2. ; & (bb5 g5 eb5 bb5)
+JH @ (e6:2 d6:2) ; & (c6:2 bb5:2)
+JD @ (d6 e6 f6 d6) ; & (eb6 d6 c6 bb5)
+JC @ [a5_d6]:2. [d6_f6]:2. ; & [bb5_eb6]:2. [g5_bb5]:2.
+AS (f5 a5 d6 a5) g5:2. e5:2. ; (d5 a4 d5 f5) d5:2. r:2
+AH (bb5:3^c6 a5) (f5:2 e5:2) ; (e5:2 d5:4) r:2
+AD (a5 bb5 a5 f5) e5:2. c#5:2. ; ([d5_f5] [e5_g5] [d5_f5] [c#5_e5]) d5:2. r:2
+AC [f5_a5]:2. [d5_f5]:2. [c#5_e5]:2. [e5_g5]:2. ; [d5_f5]:2. [d5_f5]:2. d5:2.> r:2
+10@ [c5_f5]. [f5_a5]:2.> [c5_f5].
+10& [c5_e5]. [e5_bb5]:2.> [c5_e5].
+10S @ c6:2. a5:2. ; & g5:2. e5:2.
+10H @ (bb5:2 a5:2) ; & (a5:2 g5:2)
+10D @ (a5 bb5 a5 f5) ; & (g5 a5 g5 e5)
+10C @ {b5}c6:2. r:2 ; & {a5}bb5:2. r:2
+9@ [d5_f5]. [f5_bb5]:2.> [d5_f5].
+9S @ d6:2. g#5:2. ; (a5 c#6 e6 c#6) a5:2. r:2
+9H @ (c6:2 bb5:2) ; ([g5_bb5]:2 [e5_a5]:2) [c#5_e5]:2. r:2
+9D @ (f5 g#5 bb5 a5) ; ([f5_a5] [g5_bb5] [f5_a5] [e5_g5]) [c#5_e5]:2. r:2
+9C @ {c#6}d6:2. bb5:2. ; (a5:s bb5:s a5:s) e5:2. [c#5_e5]:2.> r:2
+8@ [a5_d6]. [d6_f6]:2.> [a5_d6].
+8& [bb5_d6]. [d6_g6]:2.> [bb5_d6].
+8S @ d6:2. a5:2. ; & bb5:2. d6:2.
+8H @ (e6:2 d6:2) ; ([eb6_g6]:3 [d6_f6] [c6_eb6]:2 [bb5_d6]:2)
+8D @ (d6 e6 f6 d6) ; ([eb6_g6] [d6_f6] [c6_eb6] [bb5_d6]) [g5_bb5]:2. d6:2.
+8C @ {c#6}d6:2. a5:2. ; & [g5_bb5]:2. r:2
+7S (a5 f5 d5 f5) e5:2. c#5:2.
+7H [f5_a5]:4 (g5:2 e5:2)
+7D ([f5_a5] [e5_g5] [d5_f5] [f5_a5]) e5:2. c#5:2.
+7C {g#5}a5:2. f5:2. (e5:s f5:s e5:s) c#5:2.
+7= [d5_f5]. [f5_a5]:2.> [d5_f5]. HI

@@ -1,37 +1,42 @@
 <!DOCTYPE html>
 <html lang="en-GB"><head><meta charset="utf-8">
-<title>Minor shuffle</title>
-<meta name="claude:search" content="A musical card game that writes piano dances. Deal eight painted cards, press Play, and they become a polka or a galop, minor or major, for piano or chamber strings, while a shadow couple dances on a little stage. Tap a card to change its suit, step the key up or down, and watch the notes light up. A musical dice game, or combinatorial music toy, in the style of an old theatre poster.">
+<title>Deal me a dance</title>
+<meta name="claude:search" content="A musical card game that writes piano dances. Deal eight painted cards, press Play, and they become a polka or a galop in a minor key, while a shadow couple dances on a little stage. The King picks the tune and every other card shades it. Tap a card to change its suit, step the key up or down, and watch the notes light up. A musical dice game, or combinatorial music toy, in the style of an old theatre poster.">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#8f1426">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Figtree:wght@400;500;600;700&display=swap">
 <style>
 /*CSS*/
 </style></head><body>
-<h1 class="sr">Minor shuffle</h1>
+<h1 class="sr">Deal me a dance</h1>
 <div id="house"><canvas id="cv" aria-hidden="true"></canvas>
 <div id="hits">
-<button class="hit" id="polka" aria-pressed="true">Polka</button><button class="hit" id="galop" aria-pressed="false">Galop</button><button class="hit" id="voice"></button><button class="hit" id="menuBtn" aria-label="Menu"></button>
+<button class="hit" id="polka" aria-pressed="true">Polka</button><button class="hit" id="galop" aria-pressed="false">Galop</button><button class="hit" id="star" aria-pressed="false"></button><button class="hit" id="helpBtn" aria-label="How it works"></button><button class="hit" id="menuBtn" aria-label="Menu"></button>
 <div id="score" class="hit" tabindex="0" role="button" aria-label="The score. Tap a card's music to play from there"></div>
-<button class="hit" id="less" aria-label="Down a half step"></button><button class="hit" id="mode"></button><button class="hit" id="more" aria-label="Up a half step"></button>
+<button class="hit" id="less" aria-label="Down a half step"></button><button class="hit" id="home"></button><button class="hit" id="more" aria-label="Up a half step"></button>
 <button class="hit" id="deal" aria-label="Deal a new hand"></button><button class="hit" id="play" aria-label="Play"></button></div></div>
 <p class="sr" id="say" role="status"></p>
-<dialog id="menu" aria-labelledby="mh"><div class="sheet"><div class="mhead"><h2 id="mh">Menu</h2><button id="close" aria-label="Close">✕</button></div>
+<dialog id="menu" aria-labelledby="mh"><div class="sheet"><div class="mhead"><h2 id="mh">Menu</h2><button class="x" aria-label="Close">✕</button></div>
 <div class="row two"><button class="tile" id="back">Previous hand</button><button class="tile" id="save" hidden>Save the score</button></div>
 <p id="note" role="status"></p>
-<div class="row wrap"><span>Mode</span><div class="seg" id="modes" role="group" aria-label="Mode"><button data-mode="minor">Minor</button><button data-mode="major">Major</button></div></div>
-<div class="row wrap"><span>Played by</span><div class="seg" id="voices" role="group" aria-label="Played by"><button data-voice="piano">Piano</button><button data-voice="quartet">Chamber strings</button></div></div>
+<details id="topbox" open><summary>Your top 10</summary><p id="topnone">Tap the star at the top of the page to keep the dance you’re on.</p><div id="best"></div></details>
 <label class="row"><span>Speed <b id="bpm"></b></span><input type="range" id="speed" min="60" max="125" step="5"></label>
 <div class="row two"><button class="tile" id="reset">Reset key and speed</button></div>
 <label class="row"><span>Repeat each half</span><input type="checkbox" id="rep"></label>
 <label class="row"><span>Deal again by itself</span><input type="checkbox" id="on"></label>
+<label class="row"><span>New key with every deal</span><input type="checkbox" id="mix"></label>
 <label class="row"><span>Card sounds</span><input type="checkbox" id="noise"></label>
-<label class="row"><span>Hand number<small>1 to 65,536</small></span><input id="num" inputmode="numeric" autocomplete="off" maxlength="7"></label>
+<label class="row"><span>Hand number<small>1 to 65,536. It’s in the address too, so a link shares the hand</small></span><input id="num" inputmode="numeric" autocomplete="off" maxlength="7"></label>
 <details id="cardbox" hidden><summary>Dances you’ve finished</summary><div id="done"></div></details>
-<details><summary>What the suits do</summary><div class="suits" id="suits"></div></details>
-<details><summary>How it works</summary><p>The King calls the tune. His suit picks one of four themes for each dance, with its own bass and harmony. The Queen answers it, the Jack brings it back higher or turned over, and the Ace closes the first half. The ten and nine work a small piece of it in steps, the eight brings it back at its height, and the seven takes it home.</p><p>Each card is two bars, and its suit decides how it does its part. Any suit can follow any other.</p><p>Minor and major share the cards: the same hand keeps its shape, but the major has eight themes of its own, and its second half gathers a little speed. With the chamber strings the first violins have the tune, and the cellos and a double bass carry the bass. Spades are bowed long, hearts and diamonds lightly, and clubs are plucked.</p><p>Four choices in eight places make 4⁸ = 65,536 of each dance. Call the suits ♠ 0, ♥ 1, ♦ 2 and ♣ 3, read the hand in base 4 and add one, and you have its number:</p><p class="digits" id="digits"></p><p>The idea is from Cartes magiques musicales, a deck printed in Paris in the 19th century. The order of the ranks is theirs. All the music and the pictures here are new.</p></details>
-<details><summary>Credits</summary><p>Piano and strings: recordings from Versilian Studios’ VSCO 2 Community Edition, public domain (CC0). The close cello is Kamila Borowiak, from the Karoryfer x bigcat cello (CC0). Score engraved with VexFlow and the Bravura music font.</p></details>
+<details><summary>Credits</summary><p>Piano: recordings from Versilian Studios’ VSCO 2 Community Edition, public domain (CC0). Score engraved with VexFlow and the Bravura music font.</p></details>
 </div></dialog>
+<dialog id="help" aria-labelledby="hh"><div class="sheet"><div class="mhead"><h2 id="hh">How it works</h2><button class="x" aria-label="Close">✕</button></div>
+<div class="prose"><p>Press Deal for a new hand and Play to hear it. Tap a card to change its suit, or tap its music to start from there. The star keeps a dance in your top 10.</p><p>The King calls the tune. There are four for the polka and four for the galop, and his suit picks one. The Queen answers it, the Jack brings it back, and the Ace closes the first half. The ten and nine work a piece of it, the eight brings it back at its height, and the seven takes it home.</p><p>Each card is two bars, a question and an answer. The King’s opening comes back when the tune does, on the Jack and the eight, and changes as it goes. The suits of a card head for the same notes by different ways, so a mixed hand still makes one tune. The ten and nine belong together: the ten starts a line and moves it a step, and the nine carries it on to the brink of the eight. Any suit can follow any other.</p></div>
+<h3>What the suits do</h3><div class="suits" id="suits"></div>
+<div class="prose"><p>Four choices in eight places make 4⁸ = 65,536 of each dance. Call the suits ♠ 0, ♥ 1, ♦ 2 and ♣ 3, read the hand in base 4 and add one, and you have its number:</p><p class="digits" id="digits"></p><p>The idea is from Cartes magiques musicales, a deck printed in Paris in the 19th century. The order of the ranks is theirs. All the music and the pictures here are new.</p><p class="keys">On a keyboard, space plays and stops, D deals, S stars the dance, and − and + change the key.</p></div></div></dialog>
+<dialog id="hello" aria-labelledby="wh"><div class="sheet"><h2 id="wh">Deal me a dance</h2>
+<div class="prose"><p>Eight cards make a dance for piano. The King picks the tune, and the other seven answer it, each in the style of its suit. Deal, press Play, and tap any card to change it.</p><p>Inspired by <i>Cartes magiques musicales</i>, a 19th-century Paris deck of a thousand and one dances, arranged by someone it calls only “a well-known master”.</p></div>
+<button class="tile" id="begin" autofocus>Let’s dance</button></div></dialog>
 <script>
 /*JS*/
 </script></body></html>
