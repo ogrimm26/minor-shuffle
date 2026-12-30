@@ -20,4 +20,9 @@ const peak=(r,th)=>{const C=r==='K'?[th]:[...'SHDC'];return C.reduce((z,s)=>z+Ma
 for(const th of 'SHDC'){const K=M.cell('polka','K',th,0,th).rh.map(n=>[n.t,top(n)]),b=[K.filter(n=>n[0]<7.99),K.filter(n=>n[0]>=7.99)],go=b.map(x=>x.at(-1)[1]-x[0][1]),pk=['K','J','8'].map(r=>peak(r,th)),home=M.RANKS.flatMap((r,i)=>M.symbols('polka',r,r==='K'?th:'D',th).map((x,k)=>x.split(' ').at(-1)==='i'?i*2+k+1:0)).filter(Boolean).join(),
  walk=th==='D'||[...'SHDC'].every(s=>M.cell('polka','Q',s,0,th).lh.at(-1).ps.length);console.log('polka',th,'the King goes',go.map(x=>(x>0?'up ':'down ')+Math.abs(x)).join(', '),'half steps | home in bars',home,'| the tune reaches',pk.map(x=>x.toFixed(1)).join(', '));
  if(go[0]<3||go[1]>-3||K.at(-1)[1]%12===7||home!=='1,8,13,16'||pk[1]<pk[0]-.5||pk[2]<=pk[1]||!walk){bad++;console.log('  it does not build')}}
+// and the King has to be heard in it all, not only on the cards of his own suit: his first beat, in its own rhythm and shape (or upside down), opens at least half the other cards, and every Jack. In the diamonds a sign over a note
+// or four plain notes around it are the same turn
+const first=c=>{const L=c.rh.filter(n=>n.ps.length&&n.t<3.99),m=L.map(top);return{L,m,r:L.map(n=>n.d.toFixed(2)).join(),g:Math.sign(m[1]-m[0])}};
+for(const th of 'SHDC'){const k=first(M.cell('polka','K',th,0,th)),on=(r,s)=>{const b=first(M.cell('polka',r,s,0,th));return b.r===k.r&&b.g!==0||th==='D'&&(b.L[0].orn&&b.L[0].orn.k==='turn'||b.L.length>3&&b.m[0]===b.m[2]&&b.m[1]>b.m[0])},by=[...'SHDC'].map(s=>M.RANKS.slice(1).filter(r=>on(r,s)).length),n=by.reduce((a,b)=>a+b);
+ console.log('polka',th,`the King's figure opens ${n} of the 28 other cards | by suit`,by.join(' '));if(n<14||[...'SHDC'].some(s=>!on('J',s))||Math.min(...by)<3){bad++;console.log('  the King is not heard')}}
 process.exit(bad?1:0);
