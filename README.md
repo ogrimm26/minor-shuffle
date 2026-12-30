@@ -9,7 +9,7 @@ The King picks one of four tunes for each dance, and rules every bar of it. The 
 | Polka | The spring | The sigh | The turn | The hop |
 | Galop | The rocket | The plea | The friska | The csárdás |
 
-The star keeps a dance and its key in your top 10, the ? says how it all works, and each deal can bring a new key (there is a switch for that in the menu).
+The star keeps a dance and its key in your top 10, and the ? says how it all works. Polkas start in G♯ minor and galops in C♯ minor; − and + move the key.
 
 The idea comes from [*Cartes magiques musicales*](https://www.quaritch.com/books/playing-cards/cartes-magiques-musicales-1001-danses-pour-piano-magical-musical-cards-or-thousand-and-one-dances-for-piano/F2120/), a deck printed in Paris in the 19th century. The order of the ranks is theirs. The music and the pictures here are new.
 
