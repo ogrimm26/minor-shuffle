@@ -9,7 +9,9 @@ The King picks one of four tunes for each dance, and rules every bar of it. The 
 | Polka | The spring | The sigh | The turn | The hop |
 | Galop | The rocket | The plea | The friska | The csárdás |
 
-The idea comes from *Cartes magiques musicales*, a deck printed in Paris in the 19th century. The order of the ranks is theirs. The music and the pictures here are new.
+The star keeps a dance and its key in your top 10, the ? says how it all works, and each deal can bring a new key (there is a switch for that in the menu).
+
+The idea comes from [*Cartes magiques musicales*](https://www.quaritch.com/books/playing-cards/cartes-magiques-musicales-1001-danses-pour-piano-magical-musical-cards-or-thousand-and-one-dances-for-piano/F2120/), a deck printed in Paris in the 19th century. The order of the ranks is theirs. The music and the pictures here are new.
 
 ## Build it
 
@@ -64,7 +66,7 @@ The script that cut the piano sounds was not kept, so `snd/piano.webm` and `snd/
 
 ```sh
 npm test                       # the music: joins, all the hands, how much each theme holds together, how busy it is, how far it travels
-node test/drive.js whole       # plays the page in a stand-in browser. Also: key, hands, odd, king, home
+node test/drive.js whole       # plays the page in a stand-in browser. Also: key, hands, odd, king, home, extras
 node test/bugs.js blank        # also: keyboard, loading, first, spades, retry, pill, hidden, end, live
 node test/sound.js && python3 test/sound.py
 node test/export.js && python3 test/export.py
