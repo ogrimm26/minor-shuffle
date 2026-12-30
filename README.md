@@ -34,12 +34,14 @@ python3 -m http.server -d dist
 
 ## How a theme is written
 
-Every theme in `build/themes.txt` has two ideas, both the King's, and each is a beat long.
+Every theme in `build/themes.txt` is one tune of sixteen bars, and the suits only shade it.
 
-- **The hook** asks. The Jack and the eight open with it, because there the tune returns. The Queen, the ace and the nine arrive at it, after a beat of their own suit.
-- **The seal** answers. The second bar of every card but the seven starts with it, so the answers rhyme whatever the suits ask. The ten also opens with it, and so makes its question out of the King's answer. The seven usually turns the two round: seal first, then the hook to finish.
+- **The King's opening** is about a beat long, and starts most of the questions, moved to each card's harmony.
+- **The answers** are the same whatever the suit, so a mixed hand still adds up to the tune.
+- **The suit** writes the rest of the question. Spades step through the chord, hearts hold or lean, diamonds run for one beat, clubs hop and leave a gap.
+- **The nine is a lull.** The ten's answer has already turned to the minor, the nine stays there for both bars in long notes, and the eight wakes the tune up.
 
-What is left over belongs to the suit: half of the question, and how the answer ends. The minor polkas are older and freer, and are written out whole in `src/music.js`.
+Keep it light: one ornament to a theme, in a few set places, and a chromatic note only to lead into the next one, never in a run. `test/density.js` measures this against the minor polkas, which are older and freer, and are written out whole in `src/music.js`.
 
 To change a theme:
 
@@ -53,7 +55,7 @@ The script that cut the piano sounds was not kept, so `snd/piano.webm` and `snd/
 ## Test it
 
 ```sh
-npm test                       # the music: joins, all the hands, how much each theme holds together
+npm test                       # the music: joins, all the hands, how much each theme holds together, how busy it is
 node test/drive.js whole       # plays the page in a stand-in browser. Also: key, hands, odd, king, modes
 node test/bugs.js blank        # also: keyboard, loading, first, spades, retry, pill, hidden, end, live
 node test/sound.js && python3 test/sound.py

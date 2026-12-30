@@ -5,15 +5,16 @@ const Player = (() => {
   const ORDER = rep => rep ? [0, 1, 2, 3, 0, 1, 2, 3, 4, 5, 6, 7, 4, 5, 6, 7] : [0, 1, 2, 3, 4, 5, 6, 7];
   // seconds per semiquaver at semiquaver t (0 to 16) of card i; the dance leans into a phrase and breathes at its end
   function pace(dance, i, t, speed, last, more) { // last: the dance ends here; more: another hand follows
-    const D = Music.DANCES[dance], base = 15 / (D.bpm * speed), friska = D.major && i > 3; let k = friska ? 1 - .03 - .05 * Math.min(1, ((i - 4) * 16 + t) / 48) : 1; // the major's second half is a friska and gathers speed up to the eight
+    const D = Music.DANCES[dance], base = 15 / (D.bpm * speed), led = !!D.themes.S.feel; let k = led && D.major && i > 5 ? .96 : 1; // where the King leads, the nine is a lull; in the major the last two cards step out of it a little quicker
      const phrase = (i % 2) * 16 + t;               // four-bar phrases
     k -= .018 * Math.sin(Math.PI * Math.min(1, phrase / 24));
-    if (i === 1 && t >= 12) k += .05; if (i === 3 && t >= 8) k += .02 + .05 * (t - 8) / 8; if (i === 5 && t >= 8 && !friska) k += .03 + .12 * (t - 8) / 8;
+    if (i === 1 && t >= 12) k += .05; if (i === 3 && t >= 8) k += .02 + .05 * (t - 8) / 8; if (i === 5) k += (led ? .04 : t < 8 ? 0 : .03) + (t < 8 ? 0 : (led ? .10 : .12) * (t - 8) / 8);
     if (i === 7) { if (last) k += t < 2 ? 0 : t < 8 ? .14 * (t - 2) / 6 : .14 + .12 * Math.min(1, (t - 8) / 6); else if (t >= 4) k += .04 * (t - 4) / 12 + (more && t >= 12 ? .1 : 0); }
     return base * k; }
   const PEAK = [.6, .63, .67, .6, .5, .54, .7, .72]; // how strongly each card speaks: a quiet turn on the ten, the climax on the eight
+  const HUSH = PEAK.map((x, i) => i === 5 ? .45 : x); // the lull is softer still
   function touch(i, n, hand, round, dance, tr = 0) {
-    dance = Music.DANCES[dance].kind; const b = n.t % 8, next = PEAK[Math.min(7, i + 1)], lvl = PEAK[i] + (i === 3 || i === 7 ? 0 : (next - PEAK[i]) * n.t / 24) - (round ? .07 : 0); let v = lvl;
+    const PK = Music.DANCES[dance].themes.S.feel ? HUSH : PEAK; dance = Music.DANCES[dance].kind; const b = n.t % 8, next = PK[Math.min(7, i + 1)], lvl = PK[i] + (i === 3 || i === 7 ? 0 : (next - PK[i]) * n.t / 24) - (round ? .07 : 0); let v = lvl;
     if (hand === 'l') { v = lvl * (b === 0 ? .7 : b === 4 ? .6 : .45); if (dance === 'polka' && b === 2) v *= .96; if (tr <= -4 && n.t % 4) v *= .85; if (n.ac) v = lvl * .95; return v; }
     v += (Math.max(...n.ps.map(p => p.midi)) - tr - 74) * .006; v += b === 0 ? .06 : b === 4 ? .025 : n.t % 2 ? -.035 : 0; if (n.sOff && n.t % 8) v -= .07; if (n.ac) v += .1; if (n.st && b === 6) v -= .04; if (n.lean) v += .07; if (n.eased) v -= .06; if (n.orn) v += .02; return v - .012 * Math.max(0, n.ps[n.ps.length - 1].midi - 84); }
   const slurred = (list, k) => { let on = false; for (let j = 0; j <= k; j++) { if (list[j].sOn) on = true; if (j < k && list[j].sOff) on = false; } return on && !list[k].sOff; };
