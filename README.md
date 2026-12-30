@@ -36,12 +36,13 @@ python3 -m http.server -d dist
 
 The minor polkas, written out whole in `src/music.js`, are the model. Every theme in `build/themes.txt` is made their way.
 
-- **The King's opening** starts nearly every card, moved to that card's harmony.
-- **The suits** shade both bars of a card, and head for the same notes. Spades break the chord, hearts lean and have a trill or a turn, diamonds curl round a note, clubs crush a note or shake a quick triplet, and hop.
-- **The ten and the nine are one line of four bars.** The ten states a figure and moves it, the nine moves it once more and lands on the dominant. In the major that line lies in the minor or passes through it.
-- **The Queen, the ace and the nine end on a rest**, so the phrases breathe.
+- **The tune goes somewhere.** The King's opening comes back when the tune does, on the Jack and the eight, and is changed when it does. Between times another idea answers it, lower or higher.
+- **The harmony leaves home.** It borrows the dominant of the chord to come, or closes the first half in another key, and keeps the tonic back until it counts.
+- **The suits** shade both bars of a card, and head for the same notes. Spades break the chord, hearts lean and shake, diamonds curl round a note, clubs crush a note, shake a quick triplet or stamp.
+- **An ornament sits at the head of a bar** and leads on. It never holds up the end of one.
+- **The ten and the nine are one line of four bars**, landing on the dominant.
 
-One thing to a beat: a busy beat has a plain one beside it, and a chromatic note leads into the next one and is never part of a run. `test/density.js` and `test/cohesion.js` measure this against the minor polkas.
+One thing to a beat: a busy beat has a plain one beside it, and a chromatic note leads into the next one and is never part of a run. `test/density.js`, `test/cohesion.js` and `test/journey.js` measure all this against the minor polkas.
 
 To change a theme:
 
@@ -54,7 +55,7 @@ The script that cut the piano sounds was not kept, so `snd/piano.webm` and `snd/
 ## Test it
 
 ```sh
-npm test                       # the music: joins, all the hands, how much each theme holds together, how busy it is
+npm test                       # the music: joins, all the hands, how much each theme holds together, how busy it is, how far it travels
 node test/drive.js whole       # plays the page in a stand-in browser. Also: key, hands, odd, king, modes
 node test/bugs.js blank        # also: keyboard, loading, first, spades, retry, pill, hidden, end, live
 node test/sound.js && python3 test/sound.py

@@ -2,7 +2,7 @@
 const fs = require('fs'), RK = ['K', 'Q', 'J', 'A', '10', '9', '8', '7'], D = {}, bad = m => { throw Error('build/themes.txt: ' + m); };
 const HOME = { galop: { HI: '[f5_a5_d6]:2.> r:2', LO: '[f4_a4_d5]:2.> r:2' }, 'galop+': { HI: '[f#5_a5_d6]:2.> r:2', LO: '[f#4_a4_d5]:2.> r:2' }, 'polka+': { HI: '[b5_d6_g6]:2.> r:2', LO: '[b4_d5_g5]:2.> r:2' } }; // the last chord
 let T = null, m; for (const l of fs.readFileSync(__dirname + '/themes.txt', 'utf8').split('\n')) { if (!l.trim() || l[0] === '#') continue;
-  if (m = /^@(\S+) ([SHDC]) \| ([HDC]) \| (.*)$/.exec(l)) T = (D[m[1]] ||= {})[m[2]] = { dance: m[1], feel: m[3], say: m[4], h: {}, p: {}, c: {} };
+  if (m = /^@(\S+) ([SHDC]) \| ([HDCP]) \| (.*)$/.exec(l)) T = (D[m[1]] ||= {})[m[2]] = { dance: m[1], feel: m[3], say: m[4], h: {}, p: {}, c: {} };
   else if (m = /^(K|Q|J|A|10|9|8|7)([@&=]) (.*)$/.exec(l)) (T.p[m[1]] ||= {})[m[2]] = m[3];
   else if (m = /^((?:K|Q|J|A|10|9|8|7)[SHDC]) (.*)$/.exec(l)) T.c[m[1]] = m[2];
   else if (m = /^(K|Q|J|A|10|9|8|7) (.*)$/.exec(l)) T.h[m[1]] = m[2].split(' | ').map(b => { const x = b.split(','); if (x.length !== 5) bad(l); x[3] = x[3] === '0' ? 0 : x[3]; return x; });
