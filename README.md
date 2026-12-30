@@ -34,20 +34,19 @@ python3 -m http.server -d dist
 
 ## How a theme is written
 
-Every theme in `build/themes.txt` is one tune of sixteen bars, and the suits only shade it.
+The minor polkas, written out whole in `src/music.js`, are the model. Every theme in `build/themes.txt` is made their way.
 
-- **The King's opening** is about a beat long, and starts most of the questions, moved to each card's harmony.
-- **The answers** are the same whatever the suit, so a mixed hand still adds up to the tune.
-- **The suit** writes the rest of the question. Spades step through the chord, hearts hold or lean, diamonds run for one beat, clubs hop and leave a gap.
-- **The nine is a lull.** The ten's answer has already turned to the minor, the nine stays there for both bars in long notes, and the eight wakes the tune up.
+- **The King's opening** starts nearly every card, moved to that card's harmony.
+- **The suits** shade both bars of a card, and head for the same notes. Spades break the chord, hearts lean and have a trill or a turn, diamonds curl round a note, clubs crush a note or shake a quick triplet, and hop.
+- **The ten and the nine are one line of four bars.** The ten states a figure and moves it, the nine moves it once more and lands on the dominant. In the major that line lies in the minor or passes through it.
+- **The Queen, the ace and the nine end on a rest**, so the phrases breathe.
 
-Keep it light: one ornament to a theme, in a few set places, and a chromatic note only to lead into the next one, never in a run. `test/density.js` measures this against the minor polkas, which are older and freer, and are written out whole in `src/music.js`.
+One thing to a beat: a busy beat has a plain one beside it, and a chromatic note leads into the next one and is never part of a run. `test/density.js` and `test/cohesion.js` measure this against the minor polkas.
 
 To change a theme:
 
 ```sh
-node build/themes.js
-npm run build
+npm run build     # lays build/themes.txt out as src/themes.js first
 ```
 
 The script that cut the piano sounds was not kept, so `snd/piano.webm` and `snd/piano.json` are the only copies here.
