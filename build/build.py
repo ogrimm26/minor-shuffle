@@ -5,7 +5,6 @@ js='const PIANO='+open('snd/piano.json').read().strip()+';\n'+'\n'.join(r(f).rep
 h=r('index.html').replace('/*CSS*/',r('style.css')).replace('/*JS*/',js)
 shutil.rmtree('dist',ignore_errors=True);os.makedirs('dist/score');open('dist/index.html','w').write(h);shutil.copy('snd/piano.webm','dist/piano.webm')
 # the four themes of a dance in one key travel together
-for M in ('','M'):
-    for d in 'gp':
-        for t in range(-6,7):open(f'dist/score/{M}{d}{t}.json','w').write('{'+','.join('"%s":%s'%(h,open(f'gen/score/{M}{d}{t}{h}.json').read()) for h in 'SHDC')+'}')
+for d in 'gp':
+    for t in range(-6,7):open(f'dist/score/{d}{t}.json','w').write('{'+','.join('"%s":%s'%(h,open(f'gen/score/{d}{t}{h}.json').read()) for h in 'SHDC')+'}')
 print(len(h))

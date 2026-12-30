@@ -182,8 +182,8 @@ const Music = (() => {
       const m = /^(\()?(?:\{([a-g0-9#b]+)\})?(\[?[a-g0-9#b_r]+\]?)(?::([\d.]*\d|[ts]))?([~%^][a-g0-9#b_]+)?(\))?([.>]*)$/.exec(tok); if (!m) throw Error('token ' + tok + ' in ' + str); const body = m[3].replace(/[[\]]/g, ''), d = LEN[m[4]] || (m[4] ? +m[4] : 1), near8 = Math.round(t); if (near(t, near8)) t = near8;
       out.push({ t, d, tup: LEN[m[4]] ? 3 : 0, ps: body === 'r' ? [] : body.split('_').map(pitch), gr: m[2] ? pitch(m[2]) : null, orn: m[5] ? { k: { '~': 'trill', '%': 'turn', '^': 'shake' }[m[5][0]], up: pitch(m[5].slice(1).split('_')[0]), lo: m[5].includes('_') ? pitch(m[5].split('_')[1]) : null } : null, st: m[7].includes('.'), ac: m[7].includes('>'), sOn: !!m[1], sOff: !!m[6] }); t += d; }
     if (!near(t, 16)) throw Error('length ' + t + ' in ' + str); return out; }
-  function left(D, T, rank, card) { // the King's own accompaniment, where he has one; the card's in the minor polkas
-    const suit = T.feel === 'P' ? card === 'S' || card === 'D' ? 'D' : 'C' : T.feel || card, out = []; (T.harmony[rank]).forEach((h, b) => { const [bass, ch, b2, end] = !b && T.swap && T.swap[rank + card] || h, at = b * 8, C = ch.split(' ').map(pitch), n = (t, d, ps, x = {}) => out.push({ t: at + t, d, ps, st: false, ac: false, sOn: false, sOff: false, bass: ps.length === 1 && ps[0].midi < 60 && (t === 0 || t === 4 && ps[0] === B2[0] || t === 6 && !!end && ps === last), ...x });
+  function left(D, T, rank, card) { // a galop's accompaniment is the King's, a polka's is the card's
+    const suit = T.feel || card, out = []; (T.harmony[rank]).forEach((h, b) => { const [bass, ch, b2, end] = !b && T.swap && T.swap[rank + card] || h, at = b * 8, C = ch.split(' ').map(pitch), n = (t, d, ps, x = {}) => out.push({ t: at + t, d, ps, st: false, ac: false, sOn: false, sOff: false, bass: ps.length === 1 && ps[0].midi < 60 && (t === 0 || t === 4 && ps[0] === B2[0] || t === 6 && !!end && ps === last), ...x });
       const split = end && !/^(lead|rest)/.test(end), E = split ? end.split(' ').map(pitch) : C, last = end === 'rest' ? null : end && end.startsWith('lead') ? [pitch(end.slice(5))] : E, B2 = b2.split(' ').map(pitch);
       if (end === 'rest') { n(0, 2, [pitch(bass)], { st: true }); n(2, 2, C, { st: true }); n(4, 2, B2, { st: true, ac: rank === '7' }); n(6, 2, []); return; }
       if (suit === 'S' && !split) { n(0, 2, [pitch(bass)], { sOn: true }); n(2, 2, [C[0]]); n(4, 2, [C[1]], { sOff: !!end }); n(6, 2, end ? last : [C[0]], { sOff: !end }); return; }          // broken chord
@@ -191,13 +191,13 @@ const Music = (() => {
       if (suit === 'C' && D.kind === 'polka' && !end) { n(0, 2, [pitch(bass)], { st: true }); n(2, 2, C, { st: true }); n(4, 2, C, { st: true }); n(6, 2, []); return; }                 // the polka's hop
       n(0, 2, [pitch(bass)], { st: true }); n(2, 2, C, { st: true }); n(4, 2, B2, { st: true }); n(6, 2, last, { st: !(end && !split) }); });
     return out; }
-  G.kind = 'galop'; P.kind = 'polka'; // a dance in the major goes by its name and a plus
-  const DANCES = { galop: G, polka: P, 'galop+': { ...G, major: true, themes: THEMES['galop+'] }, 'polka+': { ...P, major: true, themes: THEMES['polka+'] } }, cache = {};
+  G.kind = 'galop'; P.kind = 'polka';
+  const DANCES = { galop: G, polka: P }, cache = {};
   // a long note that leans on the harmony before it steps into it is played with weight
   function lean(rh, lh) { rh.forEach((n, i) => { if (!n.ps.length || n.d < 1.9 || n.st || n.t % 4) return; const half = n.t - n.t % 4, pcs = new Set(lh.filter(x => x.t >= half && x.t < half + 4 || x.t >= n.t - n.t % 8 && x.t < half).flatMap(x => x.ps.map(p => p.midi % 12))), b = rh[i + 1], p = n.ps[n.ps.length - 1].midi; if (b && b.ps.length && !pcs.has(p % 12) && Math.abs(b.ps[b.ps.length - 1].midi - p) < 3 && b.ps[b.ps.length - 1].midi !== p) { n.lean = 1; b.eased = 1; } }); return rh; }
   // moving the whole dance by n semitones: by letter as well as by pitch, so an F sharp stays a leading note in every key
-  const KEYS = [['c', 0, -3], ['c', 1, 4], ['d', 0, -1], ['e', -1, -6], ['e', 0, 1], ['f', 0, -4], ['f', 1, 3], ['g', 0, -2], ['g', 1, 5], ['a', 0, 0], ['b', -1, -5], ['b', 0, 2]], MKEYS = [['c', 0, 0], ['d', -1, -5], ['d', 0, 2], ['e', -1, -3], ['e', 0, 4], ['f', 0, -1], ['f', 1, 6], ['g', 0, 1], ['a', -1, -4], ['a', 0, 3], ['b', -1, -2], ['b', 0, 5]], LET = 'cdefgab', WHITE = [0, 2, 4, 5, 7, 9, 11];
-  const keyOf = (dance, n) => { const D = DANCES[dance], [step, alt, fifths] = (D.major ? MKEYS : KEYS)[((PC[D.key] + n) % 12 + 12) % 12]; return { step, alt, fifths, name: step.toUpperCase() + (alt > 0 ? '♯' : alt < 0 ? '♭' : '') + (D.major ? ' major' : ' minor') }; };
+  const KEYS = [['c', 0, -3], ['c', 1, 4], ['d', 0, -1], ['e', -1, -6], ['e', 0, 1], ['f', 0, -4], ['f', 1, 3], ['g', 0, -2], ['g', 1, 5], ['a', 0, 0], ['b', -1, -5], ['b', 0, 2]], LET = 'cdefgab', WHITE = [0, 2, 4, 5, 7, 9, 11];
+  const keyOf = (dance, n) => { const D = DANCES[dance], [step, alt, fifths] = KEYS[((PC[D.key] + n) % 12 + 12) % 12]; return { step, alt, fifths, name: step.toUpperCase() + (alt > 0 ? '♯' : alt < 0 ? '♭' : '') + ' minor' }; };
   function shift(p, dance, n) { if (!n) return p; const k = keyOf(dance, n), from = DANCES[dance].key; let up = LET.indexOf(k.step) - LET.indexOf(from); const semis = WHITE[LET.indexOf(k.step)] + k.alt - PC[from]; up += 7 * Math.round((n - semis) / 12); const d = p.oct * 7 + LET.indexOf(p.step) + up, li = ((d % 7) + 7) % 7, oct = Math.floor(d / 7), midi = p.midi + n; return { step: LET[li], oct, alt: midi - 12 * (oct + 1) - WHITE[li], midi }; }
   // the cards of one dance under one theme (the King's suit). The King himself only knows his own
   function cell(dance, rank, suit, n = 0, th = suit) { if (rank === 'K') th = suit; const k = dance + rank + suit + n + th; if (cache[k]) return cache[k]; if (!n) { const D = DANCES[dance], T = D.themes[th], lh = left(D, T, rank, suit); return cache[k] = { rh: lean(parse(T.rh[rank][suit]), lh), lh }; }
@@ -206,6 +206,8 @@ const Music = (() => {
   // a hand is eight suits, 0 to 3, in rank order; its number is those digits read in base four, plus one
   const number = hand => hand.reduce((a, s) => a * 4 + s, 0) + 1;
   const fromNumber = n => { let k = Math.max(1, Math.min(65536, Math.round(n) || 1)) - 1; const h = []; for (let i = 0; i < 8; i++) { h.unshift(k % 4); k = Math.floor(k / 4); } return h; };
-  return { RANKS, SUITS, DANCES, keyOf, cell, symbols, number, fromNumber };
+  // what the King calls: the four tunes of each dance, by name
+  const TUNES = { polka: { S: 'The spring', H: 'The sigh', D: 'The turn', C: 'The hop' }, galop: { S: 'The rocket', H: 'The plea', D: 'The friska', C: 'The csárdás' } };
+  return { RANKS, SUITS, DANCES, TUNES, keyOf, cell, symbols, number, fromNumber };
 })();
 if (typeof module !== 'undefined') module.exports = Music;
