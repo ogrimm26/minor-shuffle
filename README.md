@@ -41,7 +41,8 @@ python3 -m http.server -d dist
 
 The polkas, written out whole in `src/music.js`, are the model. The galops in `build/themes.txt` are made their way.
 
-- **The tune goes somewhere.** The King's opening comes back when the tune does, on the Jack and the eight, and is changed when it does. Between times another idea answers it, lower or higher.
+- **The tune goes somewhere.** The King's opening comes back when the tune does, on the Jack and the eight. In a polka it comes back on his own notes in every suit, with a new chord under it or a new ending. Between times another idea answers it, lower or higher.
+- **The cards in between are bridges.** The Queen, and the ten and nine, finish a step away from the note the tune begins on, so whichever card comes next carries straight on.
 - **The harmony leaves home.** It borrows the dominant of the chord to come, or closes the first half in another key, and keeps the tonic back until it counts.
 - **The suits** shade both bars of a card, and head for the same notes. Spades break the chord, hearts lean and shake, diamonds curl round a note, clubs crush a note, shake a quick triplet or stamp.
 - **An ornament sits at the head of a bar** and leads on. It never holds up the end of one.
