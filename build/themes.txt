@@ -1,0 +1,670 @@
+# Twelve themes: the four minor galops, the four major galops, the four major polkas. The minor polkas are in src/music.js.
+# Each theme is written the way the King rules it. He has two ideas, and every other card uses both:
+#   @  his hook, a beat long     it asks: at the front when the tune returns (J, 8), at the back when a suit leads into it (Q, A, 9)
+#   #  his seal, a beat long     it answers: every second bar begins with it, so whatever a suit asks, the reply rhymes.
+#                               The seven usually turns the two round and goes home with the hook (its @ is the seal, its # the hook)
+#   &  the seal again, brought forward: the ten makes its question out of the King's answer
+# What a suit writes for itself is the rest: half of the question, and how the answer ends.
+# HI and LO are the last chord, high or low. "@galop S | DD | words": dance (a plus for the major), the King's suit, the left hand in each half, what it is.
+#   left hand: D bass and chord, H one bass and three soft chords, C the polka's hop
+# "K a | b": the harmony of two bars. "K@ x": what the hook is on that card. "QS x": the card itself.
+
+@galop S | DD | a rocket: three quick notes up the chord and a hop. The seal is a knock: two crushed notes from a half step under
+K d3,f3 a3,a2,0,i | a2,g3 c#4,e3,0,V7
+Q c#3,g3 a3,a2,0,V65 | d3,f3 a3,d3,lead c3,i
+J bb2,f3 d4,f2,0,VI | g2,g3 bb3,d3,0,iv
+A g2,e3 bb3,a2,g3 c#4,iio65 V7 | d3,f3 a3,d3,rest,i
+10 f2,a3 c4,c3,0,III | c3,e3 bb3,g2,0,V7/III
+9 g2,bb3 eb4,bb2,0,bII6 | a2,g3 c#4,a2,lead c#3,V7
+8 d3,f3 a3,a2,0,i | g2,g3 bb3,d3,0,iv
+7 a2,a3 d4,a2,g3 c#4,i64 V7 | d3,f3 a3,d2 d3,rest,i
+K@ (d5:s f5:s a5:s d6:2).
+K# {g#5}a5:2. {d#5}e5:2.
+KS @ a5:2. f5:2. ; # (g5 f5 e5 c#5)
+Q@ (e5:s g5:s a5:s c#6:2).
+Q# {c#6}d6:2. {g#5}a5:2.
+QS (a5 e5 c#5 e5) @ ; # (f5 a5 d5:2).
+QH (bb5:3 a5) @ ; # (g5:2 f5:2)
+QD (e5 f5 e5 d#5) @ ; # (g5 e5 f5:2).
+QC {g#5}a5:2. {d#5}e5:2. @ ; # d5:2.> r:2
+J@ (d5:s f5:s bb5:s d6:2).
+J# {c#6}d6:2. {a5}bb5:2.
+JS @ (bb5 f5 d5 f5) ; # (g5 bb5 g5 d5)
+JH @ (c6:2 bb5:2) ; # (a5:3 g5)
+JD @ (eb6 d6 c6 bb5) ; # (a5 g5 f#5 g5)
+JC @ {c#6}d6:2. bb5:2. ; # (d5:s g5:s bb5:s d6:2).
+A@ (a5:s g5:s e5:s c#5:2).
+A# {c#5}d5:2. {g#5}a5:2.
+AS (bb5 g5 e5 g5) @ ; # (f5 e5 d5:2).
+AH (bb5:4~c6_a5) @ ; # (e5:2 d5:2)
+AD (bb5 a5 g#5 a5) @ ; # (d5 c#5 d5:2).
+AC {a5}bb5:2. {f#5}g5:2. @ ; # d5:2.> r:2
+10& {b5}c6:2. {g#5}a5:2.
+10# {a5}bb5:2. {f#5}g5:2.
+10S & (f5 a5 c6 a5) ; # (e5 g5 bb5 g5)
+10H & (bb5:2 a5:2) ; # (a5:3 g5)
+10D & (g5 f5 e5 f5) ; # (a5 g5 f#5 g5)
+10C & (c5:s f5:s a5:s c6:2). ; # (c5:s e5:s g5:s bb5:2).
+9@ (eb5:s g5:s bb5:s eb6:2).
+9# {b#5}c#6:2. {g#5}a5:2.
+9S (bb5 g5 eb5 g5) @ ; # (e5 g5 a5:2).
+9H (c6:2 bb5:2) @ ; # (bb5:2 a5:2)
+9D (g5 ab5 a5 bb5) @ ; # (g5 f5 e5:2).
+9C {a5}bb5:2. {f#5}g5:2. @ ; # e5:2.> r:2
+8@ (f5:s a5:s d6:s f6:2).
+8# {f#6}g6:2. {c#6}d6:2.
+8S @ (a5 f5 a5 d6) ; # (bb5 d6 bb5 g5)
+8H @ (e6:2 d6:2) ; # (c6:2 bb5:2)
+8D @ (f6 e6 eb6 d6) ; # (c6 bb5 a5 bb5)
+8C @ a5:2. {c#6}d6:2. ; # (g6:s d6:s bb5:s g5:2).
+7@ (a5:s g5:s e5:s c#5:2).
+7# (d5:s f5:s a5:s d6:2).
+7S (a5 f5 d5 f5) @ ; # HI
+7H (bb5:2 g#5:2) @ ; # HI
+7D (a5 bb5 a5 g#5) @ ; # HI
+7C {g#5}a5:2. {e5}f5:2. @ ; # LO
+
+@galop H | HD | a lean: a note pressed against the harmony from a half step under. The seal is a trill that falls away
+K d3,f3 a3,a2,0,i | g2,g3 bb3,d3,0,iv
+Q e3,g3 c#4,a2,0,V43 | a2,g3 c#4,a2,lead c#3,V7
+J d3,f3 a3,a2,0,i | bb2,f3 d4,bb2,0,VI
+A g2,e3 bb3,a2,g3 c#4,iio65 V7 | d3,f3 a3,d3,rest,i
+10 g2,bb3 d4,d3,0,iv | f2,a3 c4,c3,0,III
+9 g#2,f3 b3,d3,0,viio7/V | a2,g3 c#4,a2,lead c#3,V7
+8 d3,f3 a3,a2,0,i | g2,bb3 eb4,g2,0,bII6
+7 a2,a3 d4,a2,g3 c#4,i64 V7 | d3,f3 a3,d2 d3,rest,i
+K@ (g#5:3 a5)
+K# (bb5:4~c6_a5)
+KH @ d6:2. a5:2. ; # (g5:2 d5:2)
+Q@ (d#5:3 e5)
+Q# (a5:4~bb5_g#5)
+QS (c#5 e5 a5 g5) @ ; # (e5 g5 e5:2).
+QH (bb5:2 a5:2) @ ; # (g5:2 e5:2)
+QD (g5 a5 bb5 g5) @ ; # (g5 f5 e5:2).
+QC {f#5}g5:2. {g#5}a5:2. @ ; # e5:2.> r:2
+J@ (g#5:3 a5)
+J# (d6:4~eb6_c6)
+JS @ (d6 a5 f5 a5) ; # (bb5 f5 bb5:2).
+JH @ (e6:2 d6:2) ; # (c6:2 bb5:2)
+JD @ (b5 c#6 d6 e6) ; # (c6 bb5 a5 bb5)
+JC @ (c#6:s d6:s e6:s f6:2). ; # d6:2. bb5:2.
+A@ (f5:3 e5)
+A# (f5:4~g5_e5)
+AS (bb5 g5 e5 g5) @ ; # (d5 a4 d5:2).
+AH (a5:2 g5:2) @ ; # (e5:2 d5:2)
+AD (bb5 a5 g#5 g5) @ ; # (d5 c#5 d5:2).
+AC {a5}bb5:2. g5:2. @ ; # d5:2.> r:2
+10& (bb5:4~c6_a5)
+10# (a5:4~bb5_g5)
+10S & (d6 bb5 g5 bb5) ; # (c6 a5 f5 a5)
+10H & (eb6:2 d6:2) ; # (d6:2 c6:2)
+10D & (bb5 c6 c#6 d6) ; # (a5 bb5 b5 c6)
+10C & {c#6}d6:2. g5:2. ; # {b5}c6:2. f5:2.
+9@ (c#6:3 d6)
+9# (c#6:4~d6_b5)
+9S (b5 g#5 f5 g#5) @ ; # (a5 g5 e5:2).
+9H (c6:2 b5:2) @ ; # (bb5:2 a5:2)
+9D (b5 a5 g#5 b5) @ ; # (b5 bb5 a5:2).
+9C {a#5}b5:2. {e5}f5:2. @ ; # a5:2.> r:2
+8@ (c#6:3 d6)
+8# (g6:4~ab6_f6)
+8S @ (f6 d6 a5 d6) ; # (eb6 bb5 g5 bb5)
+8H @ (f6:2 d6:2) ; # (f6:2 eb6:2)
+8D @ (d6 e6 f6 f#6) ; # (f6 eb6 d6 eb6)
+8C @ (a5:s d6:s e6:s f6:2). ; # eb6:2. bb5:2.
+7@ (e5:4~f5_d5)
+7# (c#5:3 d5)
+7S (a5 f5 d5 f5) @ ; # HI
+7H (bb5:2 a5:2) @ ; # LO
+7D (a5 bb5 a5 f5) @ ; # HI
+7C {g#5}a5:2. f5:2. @ ; # HI
+
+@galop D | DD | a friska: a note, the half step under it, the note again and a leap. The seal slides down by half steps
+K d3,f3 a3,a2,0,i | a2,g3 c#4,e3,0,V7
+Q f2,a3 d4,e3,g#3 d4,i6 V7/V | a2,a3 c#4,a2,lead c#3,V
+J d3,f3 a3,a2,0,i | g2,g3 bb3,d3,0,iv
+A e3,g3 bb3,c3,0,V7/III | f2,a3 c4,f2,rest,III
+10 d3,f#3 c4,a2,0,V7/iv | g2,g3 bb3,d3,0,iv
+9 e3,bb3 d4,g2,0,iio7 | a2,g3 c#4,a2,lead c#3,V7
+8 d3,f3 a3,a2,0,i | bb2,f3 d4,f2,0,VI
+7 a2,a3 d4,a2,g3 c#4,i64 V7 | d3,f3 a3,d2 d3,rest,i
+K@ (a5 g#5 a5 d6)
+K# (bb5 a5 ab5 g5)
+KD @ (a5 g#5 a5 f5) ; # e5:2. c#5:2.
+Q@ (b5 a#5 b5 d6)
+Q# (d6 c#6 c6 b5)
+QS (a5 f5 d5 f5) @ ; # (a5 e5 c#5 e5)
+QH (bb5:2 a5:2) @ ; # (bb5:2 a5:2)
+QD (a5 b5 c#6 d6) @ ; # (a5 g#5 a5:2).
+QC {g#5}a5:2. {c#6}d6:2. @ ; # a5:2.> r:2
+J@ (a5 g#5 a5 d6)
+J# (eb6 d6 db6 c6)
+JS @ (f6 d6 a5 d6) ; # (bb5 g5 d5 g5)
+JH @ (e6:2 d6:2) ; # (bb5:2 g5:2)
+JD @ (c#6 d6 e6 f6) ; # (bb5 a5 f#5 g5)
+JC @ {c#6}d6:2. a5:2. ; # bb5:2. g5:2.
+A@ (g5 f#5 g5 bb5)
+A# (bb5 a5 ab5 g5)
+AS (c6 g5 e5 g5) @ ; # (f5 c5 f5:2).
+AH (d6:2 c6:2) @ ; # (e5:2 f5:2)
+AD (c6 b5 bb5 a5) @ ; # (f5 e5 f5:2).
+AC {b5}c6:2. {d#5}e5:2. @ ; # f5:2.> r:2
+10& (eb6 d6 db6 c6)
+10# (c6 b5 bb5 a5)
+10S & (a5 f#5 d5 f#5) ; # (g5 bb5 d6 bb5)
+10H & (bb5:2 a5:2) ; # (f#5:2 g5:2)
+10D & (bb5 a5 g5 f#5) ; # (g5 a5 f#5 g5)
+10C & {g#5}a5:2. f#5:2. ; # {f#5}g5:2. d5:2.
+9@ (d6 c#6 d6 e6)
+9# (f6 e6 eb6 d6)
+9S (bb5 g5 e5 g5) @ ; # (c#6 e6 a5:2).
+9H (a5:2 g5:2) @ ; # (c#6:3 a5)
+9D (bb5 b5 c6 c#6) @ ; # (c#6 b5 bb5 a5)
+9C {a5}bb5:2. {f#5}g5:2. @ ; # c#6:2.> r:2
+8@ (d6 c#6 d6 f6)
+8# (g6 f6 e6 eb6)
+8S @ (a5 f5 a5 d6) ; # (d6 bb5 f5 bb5)
+8H @ (e6:2 d6:2) ; # (d6:3 bb5)
+8D @ (e6 d6 c#6 d6) ; # (d6 c6 a5 bb5)
+8C @ a5:2. {c#6}d6:2. ; # d6:2. bb5:2.
+7@ (g5 f5 e5 c#5)
+7# (d5 c#5 d5 f5)
+7S (a5 d6 a5 f5) @ ; # HI
+7H (bb5:2 a5:2) @ ; # LO
+7D (a5 g#5 a5 f5) @ ; # HI
+7C {g#5}a5:2. {e5}f5:2. @ ; # HI
+
+@galop C | DD | thirds in the csardas rhythm: short, long, short. The seal is a flick of quick thirds
+K d3,f3 a3,a2,0,i | a2,g3 c#4,e3,0,V7
+Q e3,g3 c#4,a2,0,V43 | d3,f3 a3,d3,lead c3,i
+J bb2,f3 d4,f2,0,VI | g2,g3 bb3,d3,0,iv
+A bb2,g#3 d4,bb2,0,Ger6 | a2,a3 c#4,a2,rest,V
+10 f2,a3 c4,c3,0,III | c3,e3 bb3,g2,0,V7/III
+9 g2,bb3 eb4,bb2,0,bII6 | a2,g3 c#4,a2,lead c#3,V7
+8 d3,f3 a3,a2,0,i | g2,g3 bb3,d3,0,iv
+7 a2,a3 d4,a2,g3 c#4,i64 V7 | d3,f3 a3,d2 d3,rest,i
+K@ [f5_a5]. [a5_d6]:2.> [f5_a5].
+K# ([g5_bb5] [f5_a5] [e5_g5] [f5_a5])
+KC @ [f5_a5]:2. [d5_f5]:2. ; # [e5_g5]:2. [c#5_e5]:2.
+Q@ [e5_g5]. [g5_c#6]:2.> [e5_g5].
+Q# ([f5_a5] [e5_g5] [d5_f5] [e5_g5])
+QS (a5 e5 c#5 e5) @ ; # (f5 a5 d5:2).
+QH (bb5:2 a5:2) @ ; # ([e5_g5]:2 [d5_f5]:2)
+QD (e5 f5 g5 g#5) @ ; # (f5 g5 a5:2).
+QC {g#5}a5:2. {d#5}e5:2. @ ; # [d5_f5]:2.> r:2
+J@ [d5_f5]. [f5_bb5]:2.> [d5_f5].
+J# ([bb5_d6] [a5_c6] [g5_bb5] [a5_c6])
+JS @ (bb5 f5 bb5 d6) ; # (bb5 g5 d5 g5)
+JH @ (c6:2 bb5:2) ; # ([a5_c6]:2 [g5_bb5]:2)
+JD @ (c6 d6 eb6 c#6) ; # (bb5 a5 f#5 g5)
+JC @ [f5_bb5]:2. [bb5_d6]:2. ; # [g5_bb5]:2. [bb5_d6]:2.
+A@ [d5_f5]. [f5_g#5]:2.> [d5_f5].
+A# ([e5_g5] [d5_f5] [c#5_e5] [d5_f5])
+AS (f5 bb5 d6 bb5) @ ; # (e5 c#5 e5:2).
+AH (eb6:2 d6:2) @ ; # ([d5_f5]:2 [c#5_e5]:2)
+AD (d6 c#6 c6 bb5) @ ; # (e5 d#5 e5:2).
+AC {c#6}d6:2. {a5}bb5:2. @ ; # [c#5_e5]:2.> r:2
+10& ([a5_c6] [g5_bb5] [f5_a5] [g5_bb5])
+10# ([g5_bb5] [f5_a5] [e5_g5] [f5_a5])
+10S & (a5 f5 c5 f5) ; # (g5 e5 c5 e5)
+10H & ([a5_c6]:2 [f5_a5]:2) ; # ([g5_bb5]:2 [e5_g5]:2)
+10D & (a5 bb5 b5 c6) ; # (g5 g#5 a5 bb5)
+10C & [f5_a5]. [a5_c6]:2.> [f5_a5]. ; # [e5_g5]. [g5_bb5]:2.> [e5_g5].
+9@ [eb5_g5]. [g5_bb5]:2.> [eb5_g5].
+9# ([e5_g5] [f5_a5] [g5_bb5] [f5_a5])
+9S (bb5 g5 eb5 g5) @ ; # (e5 g5 a5:2).
+9H (c6:2 bb5:2) @ ; # (bb5:2 a5:2)
+9D (g5 ab5 a5 bb5) @ ; # (g5 g#5 a5:2).
+9C {f#5}g5:2. {a5}bb5:2. @ ; # [e5_g5]:2.> r:2
+8@ [a5_d6]. [d6_f6]:2.> [a5_d6].
+8# ([eb6_g6] [d6_f6] [c6_eb6] [bb5_d6])
+8S @ (f6 d6 a5 d6) ; # (bb5 d6 bb5 g5)
+8H @ (e6:2 d6:2) ; # (c6:2 bb5:2)
+8D @ (d6 e6 f6 f#6) ; # (c6 bb5 a5 bb5)
+8C @ [d6_f6]:2. [a5_d6]:2. ; # [g5_bb5]:2. [d5_g5]:2.
+7@ ([g5_bb5] [f5_a5] [e5_g5] [c#5_e5])
+7# [d5_f5]. [f5_a5]:2.> [d5_f5].
+7S (a5 f5 d5 f5) @ ; # HI
+7H (bb5:2 a5:2) @ ; # HI
+7D (d6 c#6 b5 a5) @ ; # HI
+7C [f5_a5]:2. [a5_d6]:2. @ ; # HI
+
+@galop+ S | DD | a fanfare: the chord sprung open in four notes. The seal is a quick triplet shake and a hop down
+K d3,f#3 a3,a2,0,I | a2,g3 c#4,e3,0,V7
+Q e3,g3 c#4,a2,0,V43 | d3,f#3 a3,d3,lead c#3,I
+J d3,f#3 a3,a2,0,I | g2,g3 b3,d3,0,IV
+A g2,e3 b3,a2,g3 c#4,ii65 V7 | d3,f#3 a3,d3,rest,I
+10 g2,b3 d4,d3,0,IV | f#2,a3 d4,a2,0,I6
+9 g2,bb3 e4,bb2,0,iio65 | a2,g3 c#4,a2,lead c#3,V7
+8 d3,f#3 a3,a2,0,I | g2,b3 d4,b2,0,IV
+7 f#2,a3 d4,a2,g3 c#4,I6 V7 | d3,f#3 a3,d2 d3,rest,I
+K@ (d5 f#5 a5 d6)
+K# (a5:s b5:s a5:s g5:2).
+KS @ a5:2. f#5:2. ; # e5:2. c#5:2.
+Q@ (e5 g5 a5 c#6)
+Q# (d6:s e6:s d6:s a5:2).
+QS (c#6 a5 g5 e5) @ ; # (f#5 a5 f#5:2).
+QH (d5:2 c#5:2) @ ; # (g5:2 f#5:2)
+QD (a5 g#5 g5 f#5) @ ; # (f#5 e5 f#5:2).
+QC {g#5}a5:2. {f#5}g5:2. @ ; # f#5:2.> r:2
+J@ (d5 f#5 a5 d6)
+J# (d6:s e6:s d6:s b5:2).
+JS @ (f#6 d6 a5 d6) ; # (g5 b5 d6 b5)
+JH @ (e6:2 d6:2) ; # (a5:2 g5:2)
+JD @ (c#6 d6 e6 d#6) ; # (a5 b5 a#5 b5)
+JC @ {c#6}d6:2. a5:2. ; # g5:2. b5:2.
+A@ (c#6 a5 g5 e5)
+A# (f#5:s g5:s f#5:s a5:2).
+AS (b5 g5 e5 g5) @ ; # (f#5 e5 d5:2).
+AH (b5:4~c#6_a5) @ ; # (e5:2 d5:2)
+AD (g5 a5 a#5 b5) @ ; # (d5 c#5 d5:2).
+AC {a#5}b5:2. {f#5}g5:2. @ ; # d5:2.> r:2
+10& (b5:s c#6:s b5:s g5:2).
+10# (a5:s b5:s a5:s f#5:2).
+10S & (b5 d6 b5 g5) ; # (a5 d6 a5 f#5)
+10H & (c#6:2 b5:2) ; # (b5:2 a5:2)
+10D & (g5 a5 a#5 b5) ; # (f#5 g5 g#5 a5)
+10C & {c#6}d6:2. b5:2. ; # {c#6}d6:2. a5:2.
+9@ (e5 g5 bb5 d6)
+9# (c#6:s d6:s c#6:s a5:2).
+9S (bb5 g5 d5 g5) @ ; # (e5 g5 a5:2).
+9H (a5:2 g5:2) @ ; # (b5:2 a5:2)
+9D (bb5 a5 g#5 g5) @ ; # (g5 g#5 a5:2).
+9C {a5}bb5:2. {f#5}g5:2. @ ; # e5:2.> r:2
+8@ (f#5 a5 d6 f#6)
+8# (g6:s f#6:s g6:s d6:2).
+8S @ (a5 f#5 a5 d6) ; # (b5 d6 g5 b5)
+8H @ (e6:2 d6:2) ; # (c#6:2 b5:2)
+8D @ (e6 d6 c#6 d6) ; # (c#6 b5 a#5 b5)
+8C @ a5:2. {c#6}d6:2. ; # b5:2. d6:2.
+7@ (g5:s a5:s g5:s e5:2).
+7# (d5 f#5 a5 d6)
+7S (a5 d6 a5 f#5) @ ; # HI
+7H (b5:2 a5:2) @ ; # HI
+7D (b5 a5 g#5 a5) @ ; # HI
+7C {g#5}a5:2. {e#5}f#5:2. @ ; # LO
+
+@galop+ H | HD | a trill that wants to leap. The seal is a pair of sighing thirds
+K d3,f#3 a3,a2,0,I | e3,g3 c#4,a2,0,V43
+Q c#3,g3 a3,e3,0,V65 | d3,f#3 a3,d3,lead c#3,I
+J b2,f#3 d4,f#2,0,vi | g2,g3 b3,d3,0,IV
+A a2,g3 c#4,e3,0,V7 | d3,f#3 a3,d3,rest,I
+10 g2,b3 d4,d3,0,IV | f#2,a3 d4,a2,0,I6
+9 e3,bb3 d4,g2,0,iio7 | a2,g3 c#4,a2,lead c#3,V7
+8 d3,f#3 a3,a2,0,I | g2,b3 e4,b2,0,ii65
+7 f#2,a3 d4,a2,g3 c#4,I6 V7 | d3,f#3 a3,d2 d3,rest,I
+K@ (a5:4~b5)
+K# ([f#5_a5]:2 [e5_g5]:2)
+KH @ (d6:3 a5) ; # ([d5_f#5]:2 [c#5_e5]:2)
+Q@ (g5:4~a5)
+Q# ([g5_b5]:2 [f#5_a5]:2)
+QS (e5 g5 c#6 a5) @ ; # (f#5 d5 f#5:2).
+QH (b5:2 a5:2) @ ; # ([e5_g5]:2 [d5_f#5]:2)
+QD (a5 b5 c#6 a5) @ ; # (a5 g#5 a5:2).
+QC {b#5}c#6:2. {g#5}a5:2. @ ; # [d5_f#5]:2.> r:2
+J@ (b5:4~c#6)
+J# ([c#6_e6]:2 [b5_d6]:2)
+JS @ (d6 b5 f#5 b5) ; # (b5 g5 b5 d6)
+JH @ (f#6:3 d6) ; # ([a5_c#6]:2 [g5_b5]:2)
+JD @ (d6 e6 f#6 d#6) ; # (a5 g5 a5 b5)
+JC @ {c#6}d6:2. f#6:2. ; # [g5_b5]:2. [b5_d6]:2.
+A@ (e5:4~f#5)
+A# ([e5_g5]:2 [d5_f#5]:2)
+AS (c#6 a5 e5 g5) @ ; # (e5 c#5 d5:2).
+AH (b5:2 a5:2) @ ; # (e5:2 d5:2)
+AD (a5 g#5 g5 f#5) @ ; # (d5 c#5 d5:2).
+AC {g#5}a5:2. {f#5}g5:2. @ ; # d5:2.> r:2
+10& ([c#6_e6] [d6_f#6] [c#6_e6] [b5_d6])
+10# ([g5_b5] [a5_c#6] [g5_b5] [f#5_a5])
+10S & (b5 g5 d5 g5) ; # (a5 f#5 d5 f#5)
+10H & (g5:3 b5) ; # (d5:3 f#5)
+10D & (b5 c#6 d6 b5) ; # (a5 b5 c#6 d6)
+10C & [g5_b5]:2. [b5_d6]:2. ; # [f#5_a5]:2. [a5_d6]:2.
+9@ (bb5:4~c6)
+9# ([b5_d6]:2 [a5_c#6]:2)
+9S (g5 bb5 d6 bb5) @ ; # (e5 g5 a5:2).
+9H (a5:2 g5:2) @ ; # (b5:2 a5:2)
+9D (bb5 a5 g#5 a5) @ ; # (c#6 b5 a5:2).
+9C {f#5}g5:2. {c#6}d6:2. @ ; # a5:2.> r:2
+8@ (d6:4~e6)
+8# ([d#6_f#6]:2 [e6_g6]:2)
+8S @ (f#6 d6 a5 d6) ; # (d6 b5 g5 b5)
+8H @ (f#6:3 e6) ; # (e6:2 d6:2)
+8D @ (d6 e6 e#6 f#6) ; # (f#6 e6 d6 b5)
+8C @ {e#6}f#6:2. d6:2. ; # [b5_d6]:2. [g5_b5]:2.
+7@ (e5:4~f#5)
+7# ([e5_g5]:2 [d5_f#5]:2)
+7S (a5 d6 a5 f#5) @ ; # HI
+7H ([g5_b5]:2 [f#5_a5]:2) @ ; # LO
+7D (a5 g#5 g5 f#5) @ ; # HI
+7C {g#5}a5:2. f#5:2. @ ; # HI
+
+@galop+ D | DD | a friska: one note tapped, then three spun round the next. The seal climbs by half steps
+K d3,f#3 a3,a2,0,I | a2,g3 c#4,e3,0,V7
+Q e3,g#3 d4,b2,0,V7/V | a2,a3 c#4,a2,lead c#3,V
+J d3,f#3 a3,a2,0,I | g2,g3 b3,d3,0,IV
+A a2,g3 c#4,e3,0,V7 | d3,f#3 a3,d3,rest,I
+10 b2,f#3 d4,f#2,0,vi | f#2,a3 c#4,c#3,0,iii
+9 g#2,f#3 b3,d3,0,#ivo7 | a2,g3 c#4,a2,lead c#3,V7
+8 d3,f#3 a3,a2,0,I | g2,b3 d4,b2,0,IV
+7 f#2,a3 d4,a2,g3 c#4,I6 V7 | d3,f#3 a3,d2 d3,rest,I
+K@ d6. (a5 b5 a5)
+K# (g5 g#5 a5 b5)
+KD @ f#5. (a5 b5 a5) ; # c#6:2. a5:2.
+Q@ b5. (g#5 a5 g#5)
+Q# (a5 a#5 b5 c#6)
+QS (b5 g#5 e5 g#5) @ ; # (e6 c#6 a5:2).
+QH (c#6:2 b5:2) @ ; # (b5:2 a5:2)
+QD (d6 c#6 b5 a5) @ ; # (d6 c#6 a5:2).
+QC {a#5}b5:2. {d#6}e6:2. @ ; # e6:2.> r:2
+J@ d6. (a5 b5 a5)
+J# (b5 c6 c#6 d6)
+JS @ (f#5 a5 d6 a5) ; # (b5 g5 d5 g5)
+JH @ (e6:2 d6:2) ; # (c#6:2 b5:2)
+JD @ (d6 c#6 b5 a5) ; # (e6 d6 c#6 b5)
+JC @ {e#6}f#6:2. d6:2. ; # g5:2. b5:2.
+A@ e6. (c#6 d6 c#6)
+A# (a5 b5 c6 c#6)
+AS (a5 c#6 e6 c#6) @ ; # (d6 a5 d6:2).
+AH (d6:2 c#6:2) @ ; # (e6:2 d6:2)
+AD (b5 c#6 d6 d#6) @ ; # (d6 c#6 d6:2).
+AC {g#5}a5:2. {b#5}c#6:2. @ ; # d6:2.> r:2
+10& (b5 c6 c#6 d6)
+10# (a5 a#5 b5 c#6)
+10S & (b5 f#5 d5 f#5) ; # (a5 f#5 c#5 f#5)
+10H & (e6:2 d6:2) ; # (b5:2 a5:2)
+10D & (c#6 b5 a#5 b5) ; # (b5 a5 g#5 a5)
+10C & f#5. (b5 c#6 b5) ; # f#5. (a5 b5 a5)
+9@ d6. (b5 c#6 b5)
+9# (a5 b5 c6 c#6)
+9S (d6 b5 g#5 b5) @ ; # (e6 c#6 a5:2).
+9H (c#6:2 b5:2) @ ; # (d6:2 c#6:2)
+9D (b5 a5 g#5 b5) @ ; # (d6 c#6 b#5 c#6)
+9C {a#5}b5:2. {e#5}f#5:2. @ ; # e6:2.> r:2
+8@ f#6. (d6 e6 d6)
+8# (d6 e6 f6 f#6)
+8S @ (a5 d6 f#6 d6) ; # (g6 d6 b5 d6)
+8H @ (e6:2 d6:2) ; # (g6:3 d6)
+8D @ (f#6 e6 d6 c#6) ; # (g6 f#6 e6 d6)
+8C @ {c#6}d6:2. a5:2. ; # g6:2. d6:2.
+7@ (g5 f#5 e5 c#5)
+7# (a5 b5 c6 c#6)
+7S (a5 d6 a5 f#5) @ ; # HI
+7H (b5:2 a5:2) @ ; # HI
+7D (d6 c#6 b5 a5) @ ; # HI
+7C {g#5}a5:2. {e#5}f#5:2. @ ; # HI
+
+@galop+ C | DD | a crushed note and a snap, long and short. The seal clicks its heels in thirds: quick, quick, hop
+K d3,f#3 a3,a2,0,I | a2,g3 c#4,e3,0,V7
+Q b2,f#3 d4,f#2,0,vi | e3,g#3 d4,a2,a3 c#4,V7/V V
+J d3,f#3 a3,a2,0,I | g2,g3 b3,d3,0,IV
+A a2,g3 c#4,e3,0,V7 | d3,f#3 a3,d3,rest,I
+10 f#2,a3 c4,d3,0,V65/IV | g2,b3 d4,d3,0,IV
+9 g2,bb3 e4,bb2,0,iio65 | a2,g3 c#4,a2,lead c#3,V7
+8 d3,f#3 a3,a2,0,I | g2,b3 d4,b2,0,IV
+7 f#2,a3 d4,a2,g3 c#4,I6 V7 | d3,f#3 a3,d2 d3,rest,I
+K@ {g#5}a5:3. f#5
+K# ([g5_b5] [f#5_a5]) [e5_g5]:2.
+KC @ d6:2. a5:2. ; # [c#5_e5]:2. [e5_g5]:2.
+Q@ {c#6}d6:3. b5
+Q# ([b5_d6] [a5_c#6]) [g#5_b5]:2.
+QS (b5 f#5 d5 f#5) @ ; # (a5 c#6 a5:2).
+QH (c#6:2 b5:2) @ ; # (b5:2 a5:2)
+QD (b5 d6 c#6 b5) @ ; # (a5 g#5 a5:2).
+QC (f#5:s g#5:s a5:s b5:2). @ ; # [a5_c#6]:2.> r:2
+J@ {g#5}a5:3. f#5
+J# ([d6_f#6] [c#6_e6]) [b5_d6]:2.
+JS @ (d5 f#5 a5 d6) ; # (b5 d6 b5 g5)
+JH @ (c#6:2 d6:2) ; # ([a5_c#6]:2 [g5_b5]:2)
+JD @ (b5 c#6 d6 e6) ; # (c#6 b5 a#5 b5)
+JC @ d6:2. a5:2. ; # [d5_g5]:2. [g5_b5]:2.
+A@ {d#5}e5:3. g5
+A# ([g5_b5] [f#5_a5]) [d5_f#5]:2.
+AS (c#6 a5 g5 a5) @ ; # (d5 a4 d5:2).
+AH (b5:2 a5:2) @ ; # (e5:2 d5:2)
+AD (a5 b5 c#6 a5) @ ; # (d5 c#5 d5:2).
+AC (e5:s a5:s b5:s c#6:2). @ ; # d5:2.> r:2
+10& ([c6_e6] [b5_d6]) [a5_c6]:2.
+10# ([b5_d6] [a5_c6]) [g5_b5]:2.
+10S & (a5 f#5 d5 f#5) ; # (g5 b5 d6 b5)
+10H & (b5:2 a5:2) ; # (a5:2 g5:2)
+10D & (b5 a5 g5 f#5) ; # (a5 g5 f#5 g5)
+10C & {g#5}a5:3. f#5 ; # {f#5}g5:3. b5
+9@ {c#6}d6:3. bb5
+9# ([b5_d6] [a5_c#6]) [e5_a5]:2.
+9S (bb5 g5 e5 g5) @ ; # (e5 g5 a5:2).
+9H (a5:2 g5:2) @ ; # (b5:2 a5:2)
+9D (g5 a5 bb5 c6) @ ; # (b5 g#5 a5:2).
+9C (e5:s g5:s a5:s bb5:2). @ ; # [a5_c#6]:2.> r:2
+8@ {e#6}f#6:3. d6
+8# ([e6_g6] [d6_f#6] [c#6_e6] [b5_d6])
+8S @ (a5 d6 f#6 d6) ; # (b5 d6 g5 b5)
+8H @ (e6:2 d6:2) ; # ([a5_c#6]:2 [g5_b5]:2)
+8D @ (d6 e6 e#6 f#6) ; # (c#6 b5 a#5 b5)
+8C @ [a5_d6]:2. [d6_f#6]:2. ; # [d6_g6]:2. [b5_d6]:2.
+7@ ([g5_b5] [f#5_a5]) [e5_g5]:2.
+7# {c#5}d5:3. a5
+7S (a5 f#5 d5 f#5) @ ; # HI
+7H (b5:2 a5:2) @ ; # HI
+7D (a5 b5 c#6 d6) @ ; # HI
+7C (d5:s f#5:s g5:s a5:2). @ ; # HI
+
+@polka+ S | DD | a hop with a crushed note, and the chord tumbling after it. The seal is a turn
+K g2,b3 d4,d3,0,I | a2,f#3 c4,d3,0,V43
+Q f#2,a3 c4,d3,0,V65 | g2,b3 d4,g2,lead f#2,I
+J g2,b3 d4,d3,0,I | c3,g3 e4,g2,0,IV
+A c3,a3 e4,d3,f#3 c4,ii6 V7 | g2,b3 d4,g2,rest,I
+10 e3,g3 b3,b2,0,vi | a2,g3 c#4,e3,0,V7/V
+9 c3,g3 eb4,a2,0,iio65 | d3,f#3 c4,d3,lead f#2,V7
+8 g2,b3 d4,d3,0,I | c3,g3 e4,e3,0,IV
+7 b2,g3 d4,d3,f#3 c4,I6 V7 | g2,b3 d4,g2 d3,rest,I
+K@ {c#6}d6:2. (b5 g5)
+K# (c6:4%d6_b5)
+KS @ d5:2. (g5 b5) ; # a5:2. f#5:2.
+Q@ {b5}c6:2. (a5 f#5)
+Q# (b5:4%c6_a5)
+QS (d5 f#5 a5 d6) @ ; # (g5 b5 g5:2).
+QH (b5:2 a5:2) @ ; # (a5:2 g5:2)
+QD (f#5 g5 g#5 a5) @ ; # (a5 f#5 g5:2).
+QC d6:2. (g5:s g#5:s a5:s) @ ; # g5:2.> r:2
+J@ {c#6}d6:2. (b5 g5)
+J# (e6:4%f#6_d6)
+JS @ (b5 d6 b5 g5) ; # (c6 g5 e5 g5)
+JH @ (e6:2 d6:2) ; # (d6:2 c6:2)
+JD @ (a5 b5 c#6 d6) ; # (d6 c6 b5 c6)
+JC @ (b5:s c6:s c#6:s d6:2). ; # c6:2. g5:2.
+A@ {g#5}a5:2. (c6 a5)
+A# (d6:4%e6_c#6)
+AS (e6 c6 a5 c6) @ ; # (g5 d5 g5:2).
+AH (d6:2 c6:2) @ ; # (a5:2 g5:2)
+AD (a5 b5 c6 a5) @ ; # (g5 f#5 g5:2).
+AC {d#6}e6:2. c6:2. @ ; # g5:2.> r:2
+10& (e6:4%f#6_d#6)
+10# (c#6:4%d6_b5)
+10S & (b5 g5 e5 g5) ; # (a5 g5 e5 g5)
+10H & (c6:2 b5:2) ; # (b5:2 a5:2)
+10D & (d6 c6 a#5 b5) ; # (b5 a5 g#5 a5)
+10C & (e5:s g5:s a5:s b5:2). ; # (e5:s g5:s g#5:s a5:2).
+9@ {d6}eb6:2. (c6 a5)
+9# (d6:4%e6_c#6)
+9S (eb6 c6 a5 g5) @ ; # (a5 c6 d6:2).
+9H (d6:2 c6:2) @ ; # (e6:2 d6:2)
+9D (a5 bb5 b5 c6) @ ; # (d6 c#6 d6:2).
+9C a5:2. (bb5:s b5:s c6:s) @ ; # d6:2.> r:2
+8@ {f#6}g6:2. (d6 b5)
+8# (e6:4%f#6_d#6)
+8S @ (g5 b5 d6 b5) ; # (g6 e6 c6 e6)
+8H @ (c6:2 b5:2) ; # (d6:2 c6:2)
+8D @ (c6 c#6 d6 d#6) ; # (e6 f#6 g6 e6)
+8C @ {c#6}d6:2. b5:2. ; # g6:2. e6:2.
+7@ (a5:4%b5_g5)
+7# {c#6}d6:2. (b5 g5)
+7S (d6 b5 g5 b5) @ ; # LO
+7H (c6:2 b5:2) @ ; # LO
+7D (d6 c#6 c6 b5) @ ; # LO
+7C {c#6}d6:2. g5:2. @ ; # LO
+
+@polka+ H | HD | a long sigh with a flicker in it. The seal is the sigh in thirds, long and short
+K g2,b3 d4,d3,0,I | a2,f#3 c4,d3,0,V43
+Q g2,b3 d4,b2,0,I | d3,f#3 c4,d3,lead d#3,V7
+J e3,g3 b3,b2,0,vi | a2,g3 c4,e3,0,ii7
+A d3,f#3 c4,a2,0,V7 | g2,b3 d4,g2,rest,I
+10 c3,g3 e4,g2,0,IV | b2,g3 d4,d3,0,I6
+9 a2,g3 eb4,c3,0,iio7 | d3,f#3 c4,d3,lead f#2,V7
+8 g2,b3 d4,d3,0,I | c3,g3 e4,e3,0,IV
+7 b2,g3 d4,d3,f#3 c4,I6 V7 | g2,b3 d4,g2 d3,rest,I
+K@ (e6:2 d6:.5 c#6:.5 d6)
+K# ([b5_d6]:3 [a5_c6])
+KH @ (b5:2 g5:2) ; # ([g5_b5]:2 [f#5_a5]:2)
+Q@ (c6:2 b5:.5 a#5:.5 b5)
+Q# ([b5_d6]:3 [a5_c6])
+QS (d6 b5 g5 b5) @ ; # (a5 f#5 a5:2).
+QH (e6:2 d6:2) @ ; # ([g5_b5]:2 [f#5_a5]:2)
+QD (b5 a5 b5 c#6) @ ; # (b5 g#5 a5:2).
+QC {c#6}d6:2. g5:2. @ ; # [f#5_a5]:2.> r:2
+J@ (f#6:2 e6:.5 d#6:.5 e6)
+J# ([d6_f#6]:3 [c6_e6])
+JS @ (g5 b5 e6 b5) ; # (c6 a5 e5 g5)
+JH @ (c6:2 b5:2) ; # (b5:2 c6:2)
+JD @ (b5 c#6 d#6 e6) ; # (d6 c6 b5 c6)
+JC @ {a#5}b5:2. e6:2. ; # [a5_c6]:2. [c6_e6]:2.
+A@ (b5:2 a5:.5 g#5:.5 a5)
+A# ([a5_c6]:3 [g5_b5])
+AS (d6 a5 f#5 a5) @ ; # (a5 f#5 g5:2).
+AH (d6:2 c6:2) @ ; # (a5:2 g5:2)
+AD (d6 c#6 c6 a5) @ ; # (g5 f#5 g5:2).
+AC {c#6}d6:2. f#5:2. @ ; # g5:2.> r:2
+10& ([d6_f#6]:2 [c6_e6]:.5 [b5_d6]:.5 [c6_e6])
+10# ([c6_e6]:2 [b5_d6]:.5 [a5_c6]:.5 [b5_d6])
+10S & (g5 c6 e6 c6) ; # (g5 b5 d6 b5)
+10H & ([b5_d6]:2 [a5_c6]:2) ; # ([a5_c6]:2 [g5_b5]:2)
+10D & (e6 d6 b5 c6) ; # (d6 c6 a#5 b5)
+10C & {d#6}e6:2. g5:2. ; # {c#6}d6:2. g5:2.
+9@ (d6:2 c6:.5 b5:.5 c6)
+9# ([c#6_e6]:3 [d6_f#6])
+9S (eb6 c6 a5 g5) @ ; # (d6 a5 d6:2).
+9H (bb5:2 a5:2) @ ; # (e6:2 d6:2)
+9D (c6 bb5 a5 c6) @ ; # (e6 c#6 d6:2).
+9C {d6}eb6:2. a5:2. @ ; # d6:2.> r:2
+8@ (e6:2 d6:.5 c#6:.5 d6)
+8# ([d6_f#6]:3 [e6_g6])
+8S @ (g6 d6 b5 d6) ; # (e6 c6 g5 c6)
+8H @ (g6:4~a6_f#6) ; # (d6:2 c6:2)
+8D @ (e6 f#6 g6 e#6) ; # (f#6 e6 d6 c6)
+8C @ {f#6}g6:2. b5:2. ; # [c6_e6]:2. [e6_g6]:2.
+7@ ([g5_b5]:3 [f#5_a5])
+7# (a5:2 g5:.5 f#5:.5 g5)
+7S (d6 b5 g5 b5) @ ; # LO
+7H (e6:2 d6:2) @ ; # LO
+7D (d6 c#6 c6 b5) @ ; # LO
+7C {c#6}d6:2. b5:2. @ ; # LO
+
+@polka+ D | DD | a dash up the scale, twice as fast as anything round it, and a hop. The seal is a turn written out
+K g2,b3 d4,d3,0,I | a2,f#3 c4,d3,0,V43
+Q d3,f#3 c4,a2,0,V7 | g2,b3 d4,g2,lead b2,I
+J c3,g3 e4,e3,0,IV | b2,g3 d4,d3,0,I6
+A c3,a3 e4,d3,f#3 c4,ii6 V7 | g2,b3 d4,g2,rest,I
+10 e3,g3 b3,b2,0,vi | b2,a3 d#4,f#3,0,V7/vi
+9 c3,g3 eb4,a2,0,iio65 | d3,f#3 c4,d3,lead f#2,V7
+8 g2,b3 d4,d3,0,I | c3,g3 e4,e3,0,IV
+7 b2,g3 d4,d3,f#3 c4,I6 V7 | g2,b3 d4,g2 d3,rest,I
+K@ (g5:.5 a5:.5 b5:.5 c6:.5 d6:2).
+K# (e6 d6 c#6 d6)
+KD @ b5:2. g5:2. ; # c6:2. a5:2.
+Q@ (f#5:.5 g5:.5 a5:.5 b5:.5 c6:2).
+Q# (c6 b5 a#5 b5)
+QS (a5 d6 a5 f#5) @ ; # (d6 b5 g5:2).
+QH (b5:2 a5:2) @ ; # (a5:2 g5:2)
+QD (a5 g#5 g5 f#5) @ ; # (a5 f#5 g5:2).
+QC {c#6}d6:2. {g#5}a5:2. @ ; # g5:2.> r:2
+J@ (a5:.5 b5:.5 c6:.5 d6:.5 e6:2).
+J# (e6 d6 c#6 d6)
+JS @ (c6 g5 e5 g5) ; # (b5 g5 d6 b5)
+JH @ (d6:2 c6:2) ; # (c6:2 b5:2)
+JD @ (d#6 e6 f#6 e6) ; # (d6 c6 a#5 b5)
+JC @ {b5}c6:2. g5:2. ; # b5:2. d6:2.
+A@ (d6:.5 c6:.5 b5:.5 a5:.5 f#5:2).
+A# (b5 a5 g#5 a5)
+AS (e6 c6 a5 c6) @ ; # (g5 d5 g5:2).
+AH (b5:2 a5:2) @ ; # (a5:2 g5:2)
+AD (a5 b5 c6 c#6) @ ; # (g5 f#5 g5:2).
+AC {d#6}e6:2. a5:2. @ ; # g5:2.> r:2
+10& (c6 b5 a#5 b5)
+10# (b5 a5 g#5 a5)
+10S & (e6 b5 g5 b5) ; # (f#5 a5 d#6 b5)
+10H & (f#6:2 e6:2) ; # (c6:2 b5:2)
+10D & (g5 a5 a#5 b5) ; # (f#5 g5 g#5 a5)
+10C & {d#6}e6:2. b5:2. ; # {a#5}b5:2. f#5:2.
+9@ (a5:.5 bb5:.5 c6:.5 d6:.5 eb6:2).
+9# (eb6 d6 c#6 d6)
+9S (g5 eb5 g5 c6) @ ; # (c6 a5 d6:2).
+9H (bb5:2 a5:2) @ ; # (b5:2 a5:2)
+9D (c6 bb5 a5 g5) @ ; # (c6 b5 a5:2).
+9C {f#5}g5:2. {b5}c6:2. @ ; # d6:2.> r:2
+8@ (c6:.5 d6:.5 e6:.5 f#6:.5 g6:2).
+8# (f#6 e6 d#6 e6)
+8S @ (d6 b5 g5 b5) ; # (g6 e6 c6 e6)
+8H @ (e6:2 d6:2) ; # (d6:2 c6:2)
+8D @ (g6 f#6 e6 d6) ; # (f#6 e6 d6 c6)
+8C @ {c#6}d6:2. b5:2. ; # g6:2. e6:2.
+7@ (b5 a5 g#5 a5)
+7# (g5:.5 a5:.5 b5:.5 c6:.5 d6:2).
+7S (d6 b5 g5 b5) @ ; # HI
+7H (c6:2 b5:2) @ ; # LO
+7D (d6 c6 a#5 b5) @ ; # HI
+7C {c#6}d6:2. g5:2. @ ; # LO
+
+@polka+ C | CD | double thirds, stamped: two quick and a hop. The seal is a triplet of them, quick as a drum roll
+K g2,b3 d4,d3,0,I | d3,f#3 c4,a2,0,V7
+Q e3,g3 b3,b2,0,vi | d3,f#3 c4,d3,lead f#2,V7
+J g2,b3 d4,d3,0,I | c3,g3 e4,g2,0,IV
+A a2,f#3 c4,d3,0,V43 | g2,b3 d4,g2,rest,I
+10 a2,g3 c4,e3,0,ii7 | b2,g3 d4,d3,0,I6
+9 c3,g3 eb4,a2,0,iio65 | d3,f#3 c4,d3,lead f#2,V7
+8 g2,b3 d4,d3,0,I | c3,g3 e4,e3,0,IV
+7 b2,g3 d4,d3,f#3 c4,I6 V7 | g2,b3 d4,g2 d3,rest,I
+K@ ([g5_b5] [a5_c6]) [b5_d6]:2.
+K# ([a5_c6]:s [b5_d6]:s [a5_c6]:s) [f#5_a5]:2.
+KC @ [b5_d6]:2. [g5_b5]:2. ; # [d5_f#5]:2. [f#5_a5]:2.
+Q@ ([e5_g5] [f#5_a5]) [g5_b5]:2.
+Q# ([f#5_a5]:s [g5_b5]:s [f#5_a5]:s) [a5_c6]:2.
+QS (g5 b5 e6 b5) @ ; # (d6 c6 a5:2).
+QH (c6:2 b5:2) @ ; # ([g5_b5]:2 [f#5_a5]:2)
+QD (g5 a5 a#5 b5) @ ; # (b5 g#5 a5:2).
+QC {d#6}e6:2. b5:2. @ ; # [f#5_a5]:2.> r:2
+J@ ([g5_b5] [a5_c6]) [b5_d6]:2.
+J# ([c6_e6]:s [d6_f#6]:s [c6_e6]:s) [g5_c6]:2.
+JS @ (g5 b5 d6 b5) ; # (c6 e6 c6 g5)
+JH @ (e6:2 d6:2) ; # (d6:2 c6:2)
+JD @ (d6 c#6 d6 d#6) ; # (c6 d6 d#6 e6)
+JC @ {c#6}d6:2. g5:2. ; # [c6_e6]:2. [g5_c6]:2.
+A@ ([f#5_a5] [g5_b5]) [a5_c6]:2.
+A# ([g5_b5]:s [a5_c6]:s [g5_b5]:s) [b5_d6]:2.
+AS (d6 a5 f#5 a5) @ ; # (b5 a5 g5:2).
+AH (b5:2 a5:2) @ ; # (a5:2 g5:2)
+AD (d6 c#6 c6 b5) @ ; # (g5 f#5 g5:2).
+AC {c#6}d6:2. {g#5}a5:2. @ ; # [b4_g5]:2.> r:2
+10& ([a5_c6]:s [b5_d6]:s [a5_c6]:s) [c6_e6]:2.
+10# ([b5_d6]:s [c6_e6]:s [b5_d6]:s) [g5_b5]:2.
+10S & (c6 a5 e5 a5) ; # (d6 b5 g5 b5)
+10H & (d6:2 c6:2) ; # (c6:2 b5:2)
+10D & (e6 d6 b5 c6) ; # (a5 b5 c#6 d6)
+10C & [a5_c6]:2. [c6_e6]:2. ; # [g5_b5]:2. [b5_d6]:2.
+9@ ([a5_c6] [b5_d6]) [c6_eb6]:2.
+9# ([b5_d6]:s [c#6_e6]:s [b5_d6]:s) [a5_c6]:2.
+9S (eb6 c6 g5 c6) @ ; # (f#5 a5 d6:2).
+9H (bb5:2 a5:2) @ ; # ([g5_b5]:2 [f#5_a5]:2)
+9D (a5 bb5 b5 c6) @ ; # (b5 g#5 a5:2).
+9C {d6}eb6:2. c6:2. @ ; # [f#5_a5]:2.> r:2
+8@ ([c6_e6] [d6_f#6]) [d6_g6]:2.
+8# ([e6_g6]:s [d6_f#6]:s [e6_g6]:s) [c6_e6]:2.
+8S @ (d6 b5 g5 b5) ; # (g6 e6 c6 e6)
+8H @ (e6:2 d6:2) ; # (d6:2 c6:2)
+8D @ (g6 f#6 e#6 f#6) ; # (f#6 e6 d#6 e6)
+8C @ [b5_d6]:2. [d6_g6]:2. ; # [c6_e6]:2. [e6_g6]:2.
+7@ ([f#5_a5]:s [g5_b5]:s [f#5_a5]:s) [a5_c6]:2.
+7# ([g5_b5] [a5_c6]) [b5_d6]:2.
+7S (d6 b5 g5 b5) @ ; # HI
+7H (c6:2 b5:2) @ ; # LO
+7D (d6 c6 a#5 b5) @ ; # HI
+7C [b5_d6]:2. [g5_b5]:2. @ ; # LO
