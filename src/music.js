@@ -133,7 +133,7 @@ const Music = (() => {
            D: '(g5 a5 g5 bb5 a5 bb5 a5 f#5 ; g5 a5 g5 f#5) [bb4_d5_g5]:2.> r:2',
            C: '(bb5:s c6:s bb5:s a5:s bb5:s d6:s) a5:2. f#5:2. ; {f#5}g5:3. d5 [bb4_d5_g5]:2.> r:2' } } },
     // a quick triplet that dips and hops. Every card grows out of that triplet, each suit in its own way: clubs hop with it as the King does, spades open it into broken chords that rise and fall,
-    // diamonds let it turn and run on, hearts let it settle into a trill, and lean. All of them keep to the King's notes on the beats, so any two of them join
+    // diamonds let it turn and run on, hearts play his tune and lean on the top note, then trill on the way down
     C: { harmony: {
       K: [['g2', 'bb3 d4', 'd3', 0, 'i'], ['c3', 'f#3 a3', 'd3', 0, 'V42']],
       Q: [['bb2', 'g3 d4', 'd3', 0, 'i65'], ['d3', 'f#3 c4', 'd3', 'lead c3', 'V7']],
@@ -146,31 +146,31 @@ const Music = (() => {
       rh: {
       K: { C: '(g5:s f#5:s g5:s) bb5:2. (bb5:s a5:s bb5:s) d6:2. ; (eb6:s d6:s eb6:s) c6:2. {g#5}a5:2. f#5:2.' },
       Q: { S: '(bb5:s d6:s f6:s) d6:2. (f6:s d6:s bb5:s) g5:2. ; (a5:s c6:s eb6:s) c6:2. a5:2. r:2',
-           H: '(bb5:s a5:s bb5:s d6:4~eb6_c6 f6:2 ; f6:2 eb6 c6 a5:2). r:2',
+           H: '(bb5:s a5:s bb5:s) d6:2. (d6:s c#6:s d6:s g6 f6) ; (eb6:3~f6_d6 c6 a5:2). r:2',
            D: '(bb5:s a5:s bb5:s c6:s d6:s eb6:s) f6:2. d6:2. ; (eb6:s f6:s eb6:s d6:s c6:s bb5:s) a5:2. r:2',
            C: '(bb5:s a5:s bb5:s) d6:2. (d6:s c#6:s d6:s) f6:2. ; (eb6:s d6:s eb6:s) c6:2. {g#5}a5:2. r:2' },
       J: { S: '(g5:s b5:s d6:s) f6:2. (d6:s b5:s g5:s) d5:2. ; (eb5:s g5:s c6:s) eb6:2. c6:2. g5:2.',
-           H: '(g5:s f#5:s g5:s b5:4~c6_a5 d6:2) ; (f6:2 eb6:2 d6:2 c6:2)',
+           H: '(g5:s f#5:s g5:s) b5:2. (b5:s a5:s b5:s eb6 d6) ; (f6:2 eb6:4~f6_d6 c6:2)',
            D: '(g5:s f#5:s g5:s a5:s b5:s c6:s) d6:2. b5:2. ; (f6:s e6:s f6:s eb6:s d6:s eb6:s) c6:2. g5:2.',
            C: '(g5:s f#5:s g5:s) b5:2. (b5:s a5:s b5:s) d6:2. ; (f6:s e6:s f6:s) eb6:2. {b5}c6:2. g5:2.' },
       A: { S: '(bb5:s d6:s g6:s) d6:2. (c6:s a5:s f#5:s) a5:2. ; (g5:s bb5:s d6:s) bb5:2. g5:2.> r:2',
-           H: '(c6:2 bb5:2 a5:3^bb5 f#5) ; (a5:2 g5:4) r:2',
+           H: '(bb5:s a5:s bb5:s a5 g5) (a5:s g#5:s a5:s g5 f#5) ; (a5:2 g5:4) r:2',
            D: '(bb5:s a5:s bb5:s c6:s d6:s bb5:s) c6:2. a5:2. ; (g5:s f#5:s g5:s a5:s bb5:s a5:s) g5:2. r:2',
            C: '(bb5:s a5:s bb5:s) g5:2. {b5}c6:2. f#5:2. ; (g5:s f#5:s g5:s) d5:2. g5:2.> r:2' },
       10: { S: '(bb5:s g5:s eb5:s) g5:2. (eb5:s g5:s bb5:s) eb6:2. ; (c6:s ab5:s eb5:s) ab5:2. (eb5:s ab5:s c6:s) eb6:2.',
-           H: '(bb5:s a5:s bb5:s g5:4~ab5_f5 eb6:2) ; (db6:2 c6:2 ab5:2 eb6:2)',
+           H: '(bb5:s a5:s bb5:s) g5:2. (bb5:s a5:s bb5:s f6 eb6) ; (c6:s b5:s c6:s) ab5:2. (c6:s b5:s c6:s f6 eb6)',
            D: '(bb5:s a5:s bb5:s ab5:s g5:s ab5:s) bb5:2. eb6:2. ; (c6:s b5:s c6:s bb5:s ab5:s bb5:s) c6:2. eb6:2.',
            C: '(bb5:s a5:s bb5:s) g5:2. bb5:2. eb6:2. ; (c6:s b5:s c6:s) ab5:2. c6:2. eb6:2.' },
       9: { S: '(c#6:s a5:s g5:s) a5:2. (g5:s a5:s c#6:s) e6:2. ; (eb6:s c6:s a5:s) c6:2. a5:2. r:2',
-           H: '(d6:2 c#6:2 a5:2 e6:2 ; f6:2 eb6 c6 a5:2). r:2',
+           H: '(c#6:s b5:s c#6:s) a5:2. (c#6:s b5:s c#6:s f6 e6) ; (f6:2 eb6 c6 a5:2). r:2',
            D: '(c#6:s b5:s c#6:s b5:s a5:s b5:s) c#6:2. e6:2. ; (eb6:s d6:s eb6:s d6:s c6:s bb5:s) a5:2. r:2',
            C: '(c#6:s b5:s c#6:s) a5:2. c#6:2. e6:2. ; (eb6:s d6:s eb6:s) c6:2. a5:2. r:2' },
       8: { S: '(g5:s bb5:s d6:s) g6:2. (d6:s bb5:s g5:s) d5:2. ; (eb5:s g5:s c6:s) g6:2. eb6:2. c6:2.',
-           H: '(g5:s f#5:s g5:s bb5:4~c6_a5 d6:2) ; (g6:2 f6 eb6 d6:2 c6:2)',
+           H: '(g5:s f#5:s g5:s) bb5:2. (bb5:s a5:s bb5:s eb6 d6) ; (g6:2 eb6:4~f6_d6 c6:2)',
            D: '(g5:s f#5:s g5:s a5:s bb5:s c6:s d6:s eb6:s f6:s) g6:2. ; (eb6:s d6:s eb6:s f6:s eb6:s d6:s) c6:2. g5:2.',
            C: '(g5:s f#5:s g5:s) bb5:2. (bb5:s a5:s bb5:s) d6:2. ; (g6:s f#6:s g6:s) eb6:2. {b5}c6:2. g5:2.' },
       7: { S: '(bb5:s g5:s d5:s) g5:2. (a5:s f#5:s d5:s) f#5:2. ; (g5:s d5:s bb4:s) d5:2. [bb4_d5_g5]:2.> r:2',
-           H: '(bb5:2 g5:2 a5:4~bb5_g5 ; [bb4_g5]:6) r:2',
+           H: '(bb5:s a5:s bb5:s a5 g5 a5:4~bb5_g5 ; [bb4_g5]:6) r:2',
            D: '(bb5:s a5:s bb5:s g5:s a5:s bb5:s) a5:2. f#5:2. ; (g5:s f#5:s g5:s a5:s g5:s f#5:s) [bb4_d5_g5]:2.> r:2',
            C: '(bb5:s a5:s bb5:s) g5:2. (a5:s g5:s a5:s) f#5:2. ; (g5:s f#5:s g5:s) d5:2. [bb4_d5_g5]:2.> r:2' } } } } };
   const PC = { c: 0, d: 2, e: 4, f: 5, g: 7, a: 9, b: 11 };
@@ -193,8 +193,9 @@ const Music = (() => {
     return out; }
   G.kind = 'galop'; P.kind = 'polka';
   const DANCES = { galop: G, polka: P }, cache = {};
-  // a long note that leans on the harmony before it steps into it is played with weight
-  function lean(rh, lh) { rh.forEach((n, i) => { if (!n.ps.length || n.d < 1.9 || n.st || n.t % 4) return; const half = n.t - n.t % 4, pcs = new Set(lh.filter(x => x.t >= half && x.t < half + 4 || x.t >= n.t - n.t % 8 && x.t < half).flatMap(x => x.ps.map(p => p.midi % 12))), b = rh[i + 1], p = n.ps[n.ps.length - 1].midi; if (b && b.ps.length && !pcs.has(p % 12) && Math.abs(b.ps[b.ps.length - 1].midi - p) < 3 && b.ps[b.ps.length - 1].midi !== p) { n.lean = 1; b.eased = 1; } }); return rh; }
+  // a long note that leans on the harmony before it steps into it is played with weight, and so is a short one that sighs at the end of a quick triplet
+  const top1 = n => n.ps.length ? n.ps[n.ps.length - 1].midi : 0;
+  function lean(rh, lh) { rh.forEach((n, i) => { const sigh = n.d === 1 && n.t % 4 === 2 && i && rh[i - 1].tup && rh[i - 1].d < 1 && rh[i + 1] && rh[i + 1].d === 1 && top1(rh[i + 1]) < top1(n); if (!n.ps.length || !sigh && (n.d < 1.9 || n.st || n.t % 4)) return; const half = n.t - n.t % 4, pcs = new Set(lh.filter(x => x.t >= half && x.t < half + 4 || x.t >= n.t - n.t % 8 && x.t < half).flatMap(x => x.ps.map(p => p.midi % 12))), b = rh[i + 1], p = n.ps[n.ps.length - 1].midi; if (b && b.ps.length && !pcs.has(p % 12) && Math.abs(b.ps[b.ps.length - 1].midi - p) < 3 && b.ps[b.ps.length - 1].midi !== p) { n.lean = 1; b.eased = 1; } }); return rh; }
   // moving the whole dance by n semitones: by letter as well as by pitch, so an F sharp stays a leading note in every key
   const KEYS = [['c', 0, -3], ['c', 1, 4], ['d', 0, -1], ['e', -1, -6], ['e', 0, 1], ['f', 0, -4], ['f', 1, 3], ['g', 0, -2], ['g', 1, 5], ['a', 0, 0], ['b', -1, -5], ['b', 0, 2]], LET = 'cdefgab', WHITE = [0, 2, 4, 5, 7, 9, 11];
   const keyOf = (dance, n) => { const D = DANCES[dance], [step, alt, fifths] = KEYS[((PC[D.key] + n) % 12 + 12) % 12]; return { step, alt, fifths, name: step.toUpperCase() + (alt > 0 ? '♯' : alt < 0 ? '♭' : '') + ' minor' }; };
