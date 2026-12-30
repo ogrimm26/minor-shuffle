@@ -10,8 +10,9 @@ if (typeof THEMES === 'undefined') globalThis.THEMES = require('./themes.js');
 const Music = (() => {
   const RANKS = ['K', 'Q', 'J', 'A', '10', '9', '8', '7'], SUITS = ['S', 'H', 'D', 'C'];
   // harmony: [bass, off-beat chord, second bass, end of the bar, symbol(s)]; the end is 0, 'lead x' (a step into the next bass), 'rest', or a second chord
-  const G = { name: 'Galop', key: 'd', fifths: -1, bpm: 126, meter: '2/4', themes: THEMES.galop };
-  const P = { name: 'Polka', key: 'g', fifths: -2, bpm: 96, meter: '2/4', themes: {
+  // home: how far the dance sits from the key it is written in, in half steps. Galops are at home in C sharp minor, polkas in G sharp minor
+  const G = { name: 'Galop', key: 'd', home: -1, fifths: -1, bpm: 126, meter: '2/4', themes: THEMES.galop };
+  const P = { name: 'Polka', key: 'g', home: 1, fifths: -2, bpm: 96, meter: '2/4', themes: {
     // a broken chord that falls and springs up over its own head, then drops onto the leading note; the bass climbs by half steps under it until the Ace lets go
     S: { harmony: {
       K: [['g2', 'bb3 d4', 'd3', 0, 'i'], ['a2', 'f#3 eb4', 'c3', 0, 'viio65']],
