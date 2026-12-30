@@ -14,4 +14,10 @@ for(const th of 'SHDC'){const tune=head(M.cell('polka','K',th,0,th)),back=r=>[..
 let worst=0;const run=c=>{let r=0;return c.reduce((z,n)=>{r=n.ps.length&&n.d<1.9?r+n.d:0;return Math.max(z,r)},0)};
 for(const th of 'DSHC'){const open=[];for(const r of ['Q','A','9','7'])for(const s of 'SHDC')if(M.cell('polka',r,s,0,th).rh.at(-1).ps.length)open.push(r+s);let most=0;for(let k=0;k<4**7;k+=7)most=Math.max(most,run(M.RANKS.flatMap((r,i)=>M.cell('polka',r,i?'SHDC'[k>>2*(i-1)&3]:th,0,th).rh)));
  if(th==='D')worst=most;console.log('polka',th,'phrases that end without a rest',open.join(' ')||'none','| longest run without a breath',(most/8).toFixed(1),'bars');if(th!=='D'&&(open.length||most>worst)){bad++;console.log('  it does not breathe')}}
+// and it has to build. The King climbs in his first bar and falls in his second onto a note that isn't home; the home chord, on its own bass, waits for the Ace; and each time the tune comes round it reaches at least as high as
+// the last, and higher by the eight. Where the tune takes a breath after the Queen, the left hand walks on (the diamonds let the clubs rest there)
+const peak=(r,th)=>{const C=r==='K'?[th]:[...'SHDC'];return C.reduce((z,s)=>z+Math.max(...M.cell('polka',r,s,0,th).rh.filter(n=>n.ps.length).map(top)),0)/C.length};
+for(const th of 'SHDC'){const K=M.cell('polka','K',th,0,th).rh.map(n=>[n.t,top(n)]),b=[K.filter(n=>n[0]<7.99),K.filter(n=>n[0]>=7.99)],go=b.map(x=>x.at(-1)[1]-x[0][1]),pk=['K','J','8'].map(r=>peak(r,th)),home=M.RANKS.flatMap((r,i)=>M.symbols('polka',r,r==='K'?th:'D',th).map((x,k)=>x.split(' ').at(-1)==='i'?i*2+k+1:0)).filter(Boolean).join(),
+ walk=th==='D'||[...'SHDC'].every(s=>M.cell('polka','Q',s,0,th).lh.at(-1).ps.length);console.log('polka',th,'the King goes',go.map(x=>(x>0?'up ':'down ')+Math.abs(x)).join(', '),'half steps | home in bars',home,'| the tune reaches',pk.map(x=>x.toFixed(1)).join(', '));
+ if(go[0]<3||go[1]>-3||K.at(-1)[1]%12===7||home!=='1,8,13,16'||pk[1]<pk[0]-.5||pk[2]<=pk[1]||!walk){bad++;console.log('  it does not build')}}
 process.exit(bad?1:0);
